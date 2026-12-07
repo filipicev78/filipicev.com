@@ -1,10 +1,10 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Personal software projects by Filip Icev, including BookGamez.">
-  <meta name="theme-color" content="#f1f4ed">
+  <meta name="theme-color" content="#102c70">
   <meta property="og:title" content="Projects · Filip Icev">
   <meta property="og:description" content="Personal software projects by Filip Icev, including BookGamez.">
   <meta property="og:type" content="website">
@@ -12,16 +12,15 @@
   <meta property="og:image" content="https://filipicev.com/assets/portrait.webp">
   <link rel="canonical" href="https://filipicev.com/projects/">
   <link rel="icon" href="/assets/fi.svg" type="image/svg+xml">
-  <link rel="preload" href="/assets/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
   <title>Projects · Filip Icev</title>
-
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="wordmark" href="/">Filip Icev<span>.</span></a>
+      <a class="wordmark" href="/">Filip Icev</a>
       <nav aria-label="Main navigation">
         <a href="/">Home</a>
         <a href="/career/">Career</a>
@@ -31,45 +30,56 @@
     </div>
   </header>
   <main id="main">
-
     <div class="wrap inner-page">
-      <section class="page-intro" aria-labelledby="projects-title">
-        <h1 id="projects-title">Personal projects<span>.</span></h1>
-        <p>Software I build outside of class and work.</p>
-        <a class="text-link" href="https://github.com/filipicev78">Find me on GitHub</a>
+      <section class="page-intro">
+        <h1>Personal projects</h1>
+        <p>What I’m building outside class and work.</p>
+        <a class="text-link" href="https://github.com/filipicev78">GitHub profile</a>
       </section>
-      <article class="project" aria-labelledby="bookgamez">
-        <div class="project-art" role="img" aria-label="Illustrative BookGamez grid with the words BOOK, OPEN, and PAGE"><div class="crossword-sheet" aria-hidden="true"><p>BookGamez</p><div class="crossword">
-          <span class="blocked"></span> <span class="blocked"></span> <span class="blocked"></span> <span class="blocked"></span> <span class="blocked"></span> <span class="blocked"></span> <span class="blocked"></span>
-          <span class="blocked"></span> <span class="blocked"></span> <span class="blocked"></span> <span class="filled"><small>1</small>B</span> <span class="filled"><small>2</small>O</span> <span class="filled">O</span> <span class="filled">K</span>
-          <span class="blocked"></span> <span class="blocked"></span> <span class="blocked"></span> <span class="blocked"></span> <span class="filled">P</span> <span class="blocked"></span> <span class="blocked"></span>
-          <span class="blocked"></span> <span class="filled"><small>3</small>P</span> <span class="filled">A</span> <span class="filled">G</span> <span class="filled">E</span> <span class="blocked"></span> <span class="blocked"></span>
-          <span class="blocked"></span> <span class="blocked"></span> <span class="blocked"></span> <span class="blocked"></span> <span class="filled">N</span> <span class="blocked"></span> <span class="blocked"></span>
-          <span class="blocked"></span> <span class="blocked"></span> <span class="blocked"></span> <span class="blocked"></span> <span class="blocked"></span> <span class="blocked"></span> <span class="blocked"></span>
-          <span class="blocked"></span> <span class="blocked"></span> <span class="blocked"></span> <span class="blocked"></span> <span class="blocked"></span> <span class="blocked"></span> <span class="blocked"></span>
-        </div></div></div>
-        <div class="project-copy">
-          <p class="project-state">Prototype</p>
+
+      <article class="project-feature" aria-labelledby="bookgamez">
+        <div class="project-story">
           <h2 id="bookgamez">BookGamez</h2>
-          <p class="project-lede">A crossword made from the books on your shelf.</p>
-          <p>Search for books you’ve read, add them to your shelf, and get clues drawn from those books. The idea is to remember more of what you read by playing a puzzle.</p>
-          <div class="tags"><span>Next.js</span><span>Supabase</span><span>Google Books</span></div>
+          <p class="project-lede">A crossword drawn from books you’ve actually read.</p>
+          <p>I wanted a way to remember more of the books I’d read. BookGamez turns your own reading list into a crossword prototype, with clues tied to the books you add.</p>
+          <ul class="technology-list" aria-label="Technologies"><li>Next.js</li><li>Supabase</li><li>Google Books</li></ul>
+        </div>
+        <div class="puzzle-panel" role="img" aria-label="Sample BookGamez crossword with the words BOOK, OPEN, and PAGE">
+          <div aria-hidden="true">
+            <div class="puzzle-title">BookGamez</div>
+            <div class="puzzle-grid">
+              <span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="letter"><small>1</small>B</span><span class="letter"><small>2</small>O</span><span class="letter">O</span><span class="letter">K</span>
+              <span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="letter">P</span><span class="blank"></span><span class="blank"></span>
+              <span class="blank"></span><span class="letter"><small>3</small>P</span><span class="letter">A</span><span class="letter">G</span><span class="letter">E</span><span class="blank"></span><span class="blank"></span>
+              <span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="letter">N</span><span class="blank"></span><span class="blank"></span>
+              <span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="blank"></span>
+            </div>
+            <div class="puzzle-clue"><strong>1 Across</strong> Something you might get lost in</div>
+          </div>
         </div>
       </article>
+
       <section class="project-process" aria-labelledby="prototype-heading">
         <h2 id="prototype-heading">How the prototype works</h2>
-        <ol>
-          <li><h3>Build a shelf</h3><p>Search by title or author and save the books you’ve already read.</p></li>
-          <li><h3>Draw clues from your books</h3><p>Clues and answers are tied to individual books, so the same book’s clues can be reused across shelves.</p></li>
-          <li><h3>Put the crossword together</h3><p>The puzzle can use clues from several books and show which book each clue came from.</p></li>
-        </ol>
+        <dl>
+          <div><dt>Build a shelf</dt><dd>Search Google Books by title or author. Save books to a private shelf backed by Supabase.</dd></div>
+          <div><dt>Collect clues by book</dt><dd>Clues stay tied to their source title. Once a book has clues, the same set can be used for other readers who add it.</dd></div>
+          <div><dt>Build a crossword</dt><dd>The puzzle draws on several books from your shelf. Each clue can show its source title, so you can see where it came from.</dd></div>
+        </dl>
+      </section>
+
+      <section class="project-source" aria-labelledby="site-project">
+        <h2 id="site-project">This website</h2>
+        <div>
+          <p>The home map uses a local Natural Earth basemap. The organization cards are interactive with a mouse, touch, or keyboard and link to individual career entries.</p>
+          <a class="text-link" href="https://github.com/filipicev78/filipicev.com">Browse the source</a>
+        </div>
       </section>
     </div>
-
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <a class="wordmark" href="/">Filip Icev<span>.</span></a>
+      <a class="wordmark" href="/">Filip Icev</a>
       <div class="footer-links">
         <a href="https://www.linkedin.com/in/filipicev">LinkedIn</a>
         <a href="https://github.com/filipicev78">GitHub</a>
