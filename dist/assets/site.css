@@ -165,7 +165,7 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
 
 .bio-spread {
   position: relative;
-  padding: clamp(2.5rem, 5vw, 4.5rem) var(--gutter);
+  padding: clamp(4.5rem, 8.5vw, 8rem) var(--gutter);
 }
 .bio-backdrop {
   position: absolute;
@@ -178,44 +178,39 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
   object-fit: cover;
   filter: brightness(.74);
 }
-.bio-intro .bio-backdrop img:first-child { inset: 0 auto 0 0; width: 67%; object-position: 58% 48%; }
+.bio-intro .bio-backdrop img:first-child { inset: 0 auto 0 0; width: 63%; object-position: 52% 52%; }
 .bio-intro .bio-backdrop .bio-layer-stream { inset: 0 0 0 auto; width: 48%; object-position: center 55%; }
-.bio-intro .bio-backdrop .bio-layer-city { right: 0; bottom: 0; width: 34%; height: 38%; object-position: center 52%; }
-.bio-work .bio-backdrop img:first-child { left: 0; top: -8%; height: 108%; width: 51%; object-position: center 65%; }
+.bio-intro .bio-backdrop .bio-layer-city { right: 0; bottom: 0; width: 40%; height: 34%; object-position: center 52%; }
+.bio-work .bio-backdrop img:first-child { left: 0; top: -8%; height: 108%; width: 56%; object-position: 25% 45%; }
 .bio-work .bio-backdrop img:last-child { right: 0; width: 59%; object-position: center; }
-.bio-work .bio-backdrop .bio-layer-code { left: 0; bottom: 0; width: 44%; height: 29%; object-position: center 45%; }
-.bio-play .bio-backdrop img:first-child { left: 0; width: 38%; object-position: center 31%; }
-.bio-play .bio-backdrop img:last-child { right: 0; top: -8%; height: 108%; width: 65%; object-position: center 48%; }
+.bio-work .bio-backdrop .bio-layer-code { left: 0; bottom: 0; width: 49%; height: 33%; object-position: center 45%; }
+.bio-play .bio-backdrop img:first-child { left: 0; width: 51%; object-position: center 31%; }
+.bio-play .bio-backdrop img:last-child { right: 0; top: -8%; height: 108%; width: 69%; object-position: center 48%; }
 
 .bio-pair {
   position: relative;
   z-index: 1;
   margin-inline: auto;
-  width: min(100%, 54rem);
+  width: min(100%, 62rem);
   display: grid;
   grid-template-columns: minmax(0, .84fr) 1.16fr;
   align-items: center;
 }
-.bio-intro .bio-pair { width: min(100%, 49rem); }
 .bio-work .bio-pair { grid-template-columns: 1.16fr minmax(0, .84fr); }
 .bio-photo {
   grid-area: 1 / 1;
-  aspect-ratio: 1 / 1.13;
   height: auto;
-  object-fit: cover;
-  object-position: center 36%;
 }
 .bio-copy {
   grid-area: 1 / 2;
   z-index: 1;
-  margin-left: -1.5rem;
+  margin-left: -.75rem;
   padding: clamp(1.5rem, 3.6vw, 3.2rem);
   background: #101010;
   box-shadow: 0 .55rem 2rem #0003;
 }
-.bio-work .bio-photo { grid-column: 2; object-position: center 57%; }
-.bio-work .bio-copy { grid-column: 1; margin-inline: 0 -1.5rem; }
-.bio-play .bio-photo { object-position: center 69%; }
+.bio-work .bio-photo { grid-column: 2; }
+.bio-work .bio-copy { grid-column: 1; margin-inline: 0 -.75rem; }
 .bio-copy h2 { font-size: clamp(2.15rem, 4vw, 3.9rem); }
 .bio-copy p {
   margin-top: .75rem;
@@ -425,36 +420,36 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
     --hero-top: 7.5rem;
     --hero-photo-height: clamp(27rem, 112vw, 33rem);
   }
-  .bio-spread { padding-block: 2.1rem 2.7rem; }
+  .bio-spread { padding-block: 4rem 5.5rem; }
   .bio-pair, .bio-work .bio-pair {
-    width: min(100%, 27rem);
+    width: min(100%, 30rem);
     grid-template-columns: minmax(0, 1fr);
   }
   .bio-photo, .bio-work .bio-photo {
     grid-area: 1 / 1;
-    width: 82%;
-    aspect-ratio: 1.13;
+    width: 90%;
   }
   .bio-copy, .bio-work .bio-copy {
     grid-area: 2 / 1;
-    margin: -1.8rem 0 0 8%;
+    margin: -.75rem 0 0 8%;
   }
   .bio-work .bio-photo { justify-self: end; }
   .bio-work .bio-copy { margin-inline: 0 8%; }
-  .bio-intro .bio-backdrop .bio-layer-stream { width: 44%; }
-  .bio-intro .bio-backdrop .bio-layer-city { width: 55%; height: 29%; }
-  .bio-work { padding-bottom: 5rem; }
-  .bio-work .bio-backdrop img:first-child { width: 100%; }
+  .bio-intro .bio-backdrop img:first-child { height: 36%; width: 100%; z-index: 1; object-position: 48% 55%; }
+  .bio-intro .bio-backdrop .bio-layer-stream { width: 100%; }
+  .bio-intro .bio-backdrop .bio-layer-city { width: 72%; height: 20%; }
+  .bio-work { padding-block: 6.5rem 8rem; }
+  .bio-work .bio-backdrop img:first-child { width: 100%; object-position: 22% center; }
   .bio-work .bio-backdrop img:last-child {
     right: 0;
     bottom: 0;
-    width: 64%;
-    height: 9rem;
+    width: 54%;
+    height: 12rem;
     object-position: center 57%;
   }
-  .bio-work .bio-backdrop .bio-layer-code { width: 53%; height: 9rem; }
-  .bio-play .bio-backdrop img:first-child { width: 53%; }
-  .bio-play .bio-backdrop img:last-child { width: 52%; }
+  .bio-work .bio-backdrop .bio-layer-code { width: 63%; height: 13rem; }
+  .bio-play .bio-backdrop img:first-child { width: 100%; }
+  .bio-play .bio-backdrop img:last-child { top: auto; bottom: 0; height: 24%; width: 86%; }
   .project-feature, .project-source, .soccer, .ultimate, .project-process dl { grid-template-columns: 1fr; }
   .reading-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .book-art { aspect-ratio: 1; }
