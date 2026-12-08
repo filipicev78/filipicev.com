@@ -15,14 +15,13 @@
   <link rel="preload" href="/assets/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/nimbus-roman-italic.otf" as="font" type="font/otf" crossorigin>
   <script>
-    try {
-      const visitKey = 'filipicev.home-intro-seen';
-      if (!localStorage.getItem(visitKey)) {
-        localStorage.setItem(visitKey, '1');
-        document.documentElement.classList.add('first-home-visit');
-      }
-    } catch {
-      // Keep the title and navigation visible when storage is unavailable.
+    const navigationType = performance.getEntriesByType('navigation')[0]?.type;
+    const fromThisSite = document.referrer && new URL(document.referrer).origin === location.origin;
+    if (navigationType === 'reload' || (navigationType !== 'back_forward' && !fromThisSite)) {
+      document.documentElement.classList.add('play-home-intro');
+      window.addEventListener('pagehide', () => {
+        document.documentElement.classList.remove('play-home-intro');
+      }, { once: true });
     }
   </script>
   <link rel="stylesheet" href="/assets/site.css">
