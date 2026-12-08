@@ -23,6 +23,7 @@
   margin-inline: auto;
 }
 
+.interior .site-header { border-bottom: 2px solid #000; }
 .interior .header-inner { min-height: 4.6rem; padding-block: 0; }
 .interior .header-inner nav { gap: 0 clamp(.8rem, 2.3vw, 2.2rem); }
 .interior .header-inner nav a { color: var(--ink); }
