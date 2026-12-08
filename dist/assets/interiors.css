@@ -239,7 +239,6 @@
   align-content: start;
   gap: .95rem;
   padding-block: clamp(1.1rem, 3vw, 2rem);
-  border-top: 1px solid var(--dark-rule);
 }
 .shelf:target .shelf-title { text-decoration: underline; text-underline-offset: .2em; }
 .shelf-art { display: grid; width: min(100%, 7rem); aspect-ratio: 112 / 166; place-items: center; }
