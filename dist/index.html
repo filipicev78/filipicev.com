@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Filip Icev’s personal site, with photos from Ann Arbor and outdoors, projects, and books.">
-  <meta name="theme-color" content="#141414">
+  <meta name="theme-color" content="#e7e7e7">
   <meta property="og:title" content="Filip Icev">
   <meta property="og:description" content="Filip Icev’s personal site, with photos from Ann Arbor and outdoors, projects, and books.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://filipicev.com/">
-  <meta property="og:image" content="https://filipicev.com/assets/evening-portrait.webp">
+  <meta property="og:image" content="https://filipicev.com/assets/dock.webp">
   <link rel="canonical" href="https://filipicev.com/">
   <link rel="icon" href="/assets/fi.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
@@ -19,7 +19,7 @@
 </head>
 <body class="home-page">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
+  <header class="site-header site-header-over-photo">
     <div class="wrap header-inner">
       <nav aria-label="Main navigation">
         <a href="/" aria-current="page">Home</a>
@@ -32,19 +32,23 @@
     </div>
   </header>
   <main id="main">
-    <div class="home-masthead">
-      <!-- New York banner: https://commons.wikimedia.org/wiki/File:New_York_City,_circa_1932.jpg -->
-      <img src="/assets/home-new-york.webp" alt="" width="1720" height="800" fetchpriority="high" decoding="async">
-      <div class="wrap">
-        <h1>Filip Icev</h1>
+    <section class="home-hero" aria-labelledby="home-title">
+      <img src="/assets/dock-extended-sky.png" alt="Filip walking along a dock in a black-and-white photograph" width="1546" height="1237" fetchpriority="high" decoding="async">
+      <div class="wrap hero-heading">
+        <h1 id="home-title">Filip Icev</h1>
       </div>
+    </section>
+
+    <!-- New York photo: https://commons.wikimedia.org/wiki/File:New_York_City,_circa_1932.jpg -->
+    <div class="collage-opening" aria-hidden="true">
+      <img src="/assets/home-new-york.webp" alt="" width="1720" height="800" loading="lazy" decoding="async">
     </div>
 
     <section class="bio-spread bio-intro" aria-labelledby="intro-title">
       <div class="bio-backdrop" aria-hidden="true">
         <!-- Seattle photo: https://commons.wikimedia.org/wiki/File:Seattle_Kerry_Park_Skyline.jpg -->
-        <img src="/assets/home-seattle.webp" alt="" width="1280" height="640" decoding="async">
-        <img src="/assets/home-river.webp" alt="" width="677" height="900" decoding="async">
+        <img src="/assets/home-seattle.webp" alt="" width="1280" height="640" loading="lazy" decoding="async">
+        <img src="/assets/home-river.webp" alt="" width="677" height="900" loading="lazy" decoding="async">
       </div>
       <div class="bio-pair">
         <div class="bio-copy">
@@ -52,7 +56,7 @@
           <p>I’m from Kirkland, Washington, and now I study computer science and math at the University of Michigan in Ann Arbor. I’ve loved both since I was a kid.</p>
           <a class="text-link" href="/education/">School</a>
         </div>
-        <img class="bio-photo" src="/assets/evening-portrait.webp" alt="Filip in a pale blue shirt near the water at dusk" width="687" height="1031" decoding="async">
+        <img class="bio-photo" src="/assets/evening-portrait.webp" alt="Filip in a pale blue shirt near the water at dusk" width="687" height="1031" loading="lazy" decoding="async">
       </div>
     </section>
 
