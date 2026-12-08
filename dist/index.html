@@ -14,6 +14,17 @@
   <link rel="icon" href="/assets/fi.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/nimbus-roman-italic.otf" as="font" type="font/otf" crossorigin>
+  <script>
+    try {
+      const visitKey = 'filipicev.home-intro-seen';
+      if (!localStorage.getItem(visitKey)) {
+        localStorage.setItem(visitKey, '1');
+        document.documentElement.classList.add('first-home-visit');
+      }
+    } catch {
+      // Keep the title and navigation visible when storage is unavailable.
+    }
+  </script>
   <link rel="stylesheet" href="/assets/site.css">
   <title>Filip Icev</title>
 </head>
@@ -52,7 +63,6 @@
         <div class="bio-copy">
           <h2 id="intro-title">About Me</h2>
           <p>I was born and raised in Kirkland, Washington, in a first-generation Macedonian family. I've loved computer science and mathematics from a young age, and I now study both at the University of Michigan in Ann Arbor. I've always been curious about how things work, and I consider myself a lifelong learner.</p>
-          <a class="text-link" href="/education/">School</a>
         </div>
         <img class="bio-photo" src="/assets/evening-portrait.webp" alt="Filip in a pale blue shirt near the water at dusk" width="687" height="1031" loading="lazy" decoding="async">
       </div>
