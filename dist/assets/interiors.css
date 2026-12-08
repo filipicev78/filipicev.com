@@ -182,9 +182,16 @@
 .coursework dd { color: var(--dark-muted); }
 
 .project-mast { position: relative; padding-top: clamp(3rem, 7vw, 6rem); }
-.project-opening { display: grid; grid-template-columns: 1.2fr 1fr; column-gap: clamp(1rem, 5vw, 5rem); align-items: end; margin-bottom: clamp(1.75rem, 4vw, 3.5rem); }
-.project-opening h1 { grid-row: span 2; }
-.project-opening a { justify-self: start; }
+.project-opening {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.25rem, 5vw, 5rem);
+  margin-bottom: clamp(1.75rem, 4vw, 3.5rem);
+}
+.project-opening .page-summary { margin-top: clamp(1rem, 2.5vw, 2rem); }
+.project-opening .quiet-link { margin-top: .4rem; }
+.project-photo { width: min(100%, 22rem); justify-self: end; }
 .project-spread {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
@@ -307,8 +314,8 @@
   .interior .footer-inner { flex-wrap: wrap; padding-block: 1rem; }
   .dark-rise { padding-top: calc(var(--rise) + 2.25rem); }
   .work-mast, .school-mast, .school-entry, .project-opening, .project-spread, .site-notes, .reading-mast, .hobby-chapter { grid-template-columns: 1fr; }
-  .project-opening, .work-mast { gap: .75rem; }
-  .project-opening h1 { grid-row: auto; }
+  .work-mast { gap: .75rem; }
+  .project-photo { justify-self: start; }
   .work-mast { padding-top: 1.55rem; }
   .work-index { gap: 0 1rem; margin-top: .25rem; }
   .work-hero { margin-inline: calc(-1 * var(--edge)); }
