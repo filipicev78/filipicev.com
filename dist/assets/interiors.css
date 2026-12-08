@@ -222,44 +222,33 @@
 .site-notes { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; align-items: center; margin-top: clamp(3rem, 8vw, 7rem); }
 .site-notes p { max-width: 43ch; }
 
-.reading-mast { display: grid; grid-template-columns: 1.2fr 1fr; gap: 7%; align-items: center; padding-block: clamp(2.25rem, 5vw, 4.5rem); }
-.reading-photo img { width: 100%; aspect-ratio: 1.33; object-fit: cover; object-position: 40% center; }
-.reading-opening .page-summary { margin-top: 1.5rem; }
-.reading-opening .quiet-link { margin-top: .4rem; }
-.shelf-section { padding-block: clamp(3rem, 6vw, 5rem) clamp(4rem, 8vw, 7rem); }
-.shelf-heading { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1.5rem 2rem; }
-.shelf-controls { display: flex; flex-wrap: wrap; gap: .9rem; }
-.shelf-controls > div { display: grid; gap: .45rem; font-size: .9rem; }
-.shelf-controls :is(input, select) {
-  min-height: 2.75rem;
-  padding: .55rem .7rem;
-  border: 1px solid var(--dark-rule);
-  border-radius: 0;
-  background: var(--dark);
-  color: var(--dark-ink);
-  font: inherit;
+.reading-mast {
+  display: grid;
+  grid-template-columns: minmax(0, .88fr) minmax(0, 1fr);
+  gap: clamp(1.75rem, 7vw, 7rem);
+  align-items: center;
+  padding-block: clamp(2.25rem, 5vw, 4.5rem);
 }
-.shelf-controls input { width: min(15rem, 100%); }
-.shelf-count { color: var(--dark-muted); margin-block: .85rem 1rem; font-size: .875rem; }
+.reading-opening .page-summary { max-width: 40ch; margin-top: clamp(1rem, 3vw, 2.5rem); }
+.reading-photo img { width: 100%; height: auto; }
+.shelf-section { padding-block: clamp(3rem, 6vw, 5rem) clamp(4rem, 8vw, 7rem); }
 .shelf-list {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 clamp(1.5rem, 5vw, 5rem);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  column-gap: clamp(.85rem, 3vw, 3rem);
   padding: 0;
-  margin: 0;
+  margin: clamp(1.5rem, 4vw, 3rem) 0 0;
   list-style: none;
 }
 .shelf {
   display: grid;
-  grid-template-columns: 3.8rem minmax(0, 1fr);
-  gap: clamp(.85rem, 2vw, 1.25rem);
-  align-items: center;
-  min-height: 8.45rem;
-  padding-block: 1rem;
+  align-content: start;
+  gap: .95rem;
+  padding-block: clamp(1.1rem, 3vw, 2rem);
   border-top: 1px solid var(--dark-rule);
 }
 .shelf:target .shelf-title { text-decoration: underline; text-underline-offset: .2em; }
-.shelf-art { display: grid; width: 100%; aspect-ratio: .69; place-items: center; }
+.shelf-art { display: grid; width: min(100%, 7rem); aspect-ratio: 112 / 166; place-items: center; }
 .shelf-art img { width: 100%; height: 100%; object-fit: contain; }
 .shelf-placeholder {
   display: grid;
@@ -269,14 +258,13 @@
   border: 1px solid var(--dark-rule);
   background: var(--ink);
   color: var(--dark-ink);
-  padding: .22rem;
-  font: italic .68rem / 1.05 var(--display);
+  padding: .45rem;
+  font: italic .92rem / 1.08 var(--display);
   text-align: center;
   overflow-wrap: anywhere;
 }
-.interior .shelf-title { font: 600 clamp(1rem, 1.55vw, 1.22rem) / 1.2 var(--type); letter-spacing: normal; text-wrap: pretty; }
-.shelf-author { margin-top: .18rem; font-size: .94rem; }
-.shelf-category { color: var(--dark-muted); font-size: .875rem; }
+.interior .shelf-title { font: italic clamp(1.25rem, 2vw, 1.55rem) / 1.08 var(--display); text-wrap: pretty; }
+.shelf-author { margin-top: .35rem; color: var(--dark-muted); font-size: .9rem; }
 
 .hobby-mast { background: var(--dark); }
 .hobby-landscape img { height: clamp(19rem, 54vw, 43rem); object-fit: cover; object-position: 50% 57%; }
@@ -310,7 +298,6 @@
     margin-inline: 0 auto;
   }
   .work-entry:nth-of-type(even) .work-brand img { margin-inline: auto 0; }
-  .reading-mast { gap: 5%; }
 }
 
 @media (max-width: 620px) {
@@ -336,10 +323,8 @@
   .project-notes dl > div { border-bottom: 0; }
   .project-notes dl > div + div { border-left: 0; padding-left: 0; }
   .project-notes dl > div:last-child { border-bottom: 1px solid var(--dark-rule); }
-  .reading-opening { grid-row: 1; }
   .reading-mast { gap: 1.35rem; }
-  .reading-photo img { aspect-ratio: 1.65; }
-  .shelf-list { grid-template-columns: 1fr; }
+  .shelf-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hobby-landscape img { object-position: 53% 55%; }
   .hobby-opening { padding: 1.2rem; }
   .hobby-chapter { gap: 1rem; }
@@ -349,6 +334,4 @@
 @media (max-width: 375px) {
   .interior .header-inner nav { display: grid; grid-template-columns: repeat(3, 1fr); }
   .interior h1 { font-size: 3.65rem; }
-  .shelf-controls { flex-direction: column; width: 100%; }
-  .shelf-controls input { width: 100%; }
 }
