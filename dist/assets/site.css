@@ -249,8 +249,6 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
   color: #e3e0dc;
   font-size: clamp(1rem, 1.5vw, 1.18rem);
 }
-.bio-copy .text-link { margin-top: .42rem; }
-.bio-links { display: flex; flex-wrap: wrap; gap: 0 1.3rem; }
 .text-link { min-height: 2.75rem; display: inline-flex; align-items: center; font-size: .91rem; font-weight: 600; }
 
 .reading-list { list-style: none; padding: 0; margin: 0; }
