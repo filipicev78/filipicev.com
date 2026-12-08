@@ -165,7 +165,7 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
 
 .bio-spread {
   position: relative;
-  padding: clamp(4.5rem, 8.5vw, 8rem) var(--gutter);
+  padding: clamp(5.5rem, 9.75vw, 9.5rem) var(--gutter);
 }
 .bio-backdrop {
   position: absolute;
@@ -178,25 +178,25 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
   object-fit: cover;
   filter: brightness(.74);
 }
-.bio-intro .bio-backdrop img:first-child { inset: 0 auto 0 0; width: 63%; object-position: 52% 52%; }
-.bio-intro .bio-backdrop .bio-layer-stream { inset: 0 0 0 auto; width: 48%; object-position: center 55%; }
-.bio-intro .bio-backdrop .bio-layer-city { right: 0; bottom: 0; width: 40%; height: 34%; object-position: center 52%; }
-.bio-work .bio-backdrop img:first-child { left: 0; top: -8%; height: 108%; width: 56%; object-position: 25% 45%; }
-.bio-work .bio-backdrop img:last-child { right: 0; width: 59%; object-position: center; }
-.bio-work .bio-backdrop .bio-layer-code { left: 0; bottom: 0; width: 49%; height: 33%; object-position: center 45%; }
-.bio-play .bio-backdrop img:first-child { left: 0; width: 51%; object-position: center 31%; }
-.bio-play .bio-backdrop img:last-child { right: 0; top: -8%; height: 108%; width: 69%; object-position: center 48%; }
+.bio-intro .bio-backdrop img:first-child { inset: 0 auto 0 0; width: 67%; object-position: 58% 52%; }
+.bio-intro .bio-backdrop .bio-layer-canopy { inset: 0 0 0 auto; width: 48%; object-position: center 55%; }
+.bio-intro .bio-backdrop .bio-layer-math { right: 0; bottom: 0; width: 43%; height: 38%; object-position: center; }
+.bio-work .bio-backdrop img:first-child { left: 0; top: -8%; height: 108%; width: 59%; object-position: center 45%; }
+.bio-work .bio-backdrop img:last-child { right: 0; width: 60%; object-position: center 52%; }
+.bio-work .bio-backdrop .bio-layer-binary { left: 0; bottom: 0; width: 46%; height: 37%; object-position: center 43%; filter: brightness(1.35); }
+.bio-play .bio-backdrop img:first-child { left: 0; width: 54%; object-position: center 30%; }
+.bio-play .bio-backdrop img:last-child { right: 0; top: -8%; height: 108%; width: 69%; object-position: center; }
 
 .bio-pair {
   position: relative;
   z-index: 1;
   margin-inline: auto;
-  width: min(100%, 62rem);
+  width: min(100%, 66rem);
   display: grid;
-  grid-template-columns: minmax(0, .84fr) 1.16fr;
+  grid-template-columns: minmax(0, .88fr) 1.12fr;
   align-items: center;
 }
-.bio-work .bio-pair { grid-template-columns: 1.16fr minmax(0, .84fr); }
+.bio-work .bio-pair { grid-template-columns: 1.12fr minmax(0, .88fr); }
 .bio-photo {
   grid-area: 1 / 1;
   height: auto;
@@ -420,14 +420,14 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
     --hero-top: 7.5rem;
     --hero-photo-height: clamp(27rem, 112vw, 33rem);
   }
-  .bio-spread { padding-block: 4rem 5.5rem; }
+  .bio-spread { padding-block: 5rem 6.5rem; }
   .bio-pair, .bio-work .bio-pair {
-    width: min(100%, 30rem);
+    width: min(100%, 32rem);
     grid-template-columns: minmax(0, 1fr);
   }
   .bio-photo, .bio-work .bio-photo {
     grid-area: 1 / 1;
-    width: 90%;
+    width: 94%;
   }
   .bio-copy, .bio-work .bio-copy {
     grid-area: 2 / 1;
@@ -435,21 +435,21 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
   }
   .bio-work .bio-photo { justify-self: end; }
   .bio-work .bio-copy { margin-inline: 0 8%; }
-  .bio-intro .bio-backdrop img:first-child { height: 36%; width: 100%; z-index: 1; object-position: 48% 55%; }
-  .bio-intro .bio-backdrop .bio-layer-stream { width: 100%; }
-  .bio-intro .bio-backdrop .bio-layer-city { width: 72%; height: 20%; }
-  .bio-work { padding-block: 6.5rem 8rem; }
-  .bio-work .bio-backdrop img:first-child { width: 100%; object-position: 22% center; }
+  .bio-intro .bio-backdrop img:first-child { height: 31%; width: 100%; z-index: 1; object-position: 53% 55%; }
+  .bio-intro .bio-backdrop .bio-layer-canopy { width: 100%; }
+  .bio-intro .bio-backdrop .bio-layer-math { width: 77%; height: 23%; }
+  .bio-work { padding-block: 7.5rem 9rem; }
+  .bio-work .bio-backdrop img:first-child { width: 100%; object-position: 46% 40%; }
   .bio-work .bio-backdrop img:last-child {
     right: 0;
     bottom: 0;
     width: 54%;
-    height: 12rem;
+    height: 13rem;
     object-position: center 57%;
   }
-  .bio-work .bio-backdrop .bio-layer-code { width: 63%; height: 13rem; }
+  .bio-work .bio-backdrop .bio-layer-binary { width: 57%; height: 14rem; }
   .bio-play .bio-backdrop img:first-child { width: 100%; }
-  .bio-play .bio-backdrop img:last-child { top: auto; bottom: 0; height: 24%; width: 86%; }
+  .bio-play .bio-backdrop img:last-child { top: auto; bottom: 0; height: 26%; width: 92%; }
   .project-feature, .project-source, .soccer, .ultimate, .project-process dl { grid-template-columns: 1fr; }
   .reading-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .book-art { aspect-ratio: 1; }
