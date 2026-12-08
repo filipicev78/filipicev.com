@@ -39,62 +39,66 @@
   <main id="main" tabindex="-1">
     <div class="frame work-mast">
       <h1>Career</h1>
-      <div class="page-summary">
-        <p>I build software that takes manual work out of engineering workflows, from keeping documentation current to turning plain-language requests into tool calls.</p>
+      <div class="work-intro">
+        <p>I build software that automates engineering work, from keeping documentation current to running platform tools with plain-language requests.</p>
         <a class="quiet-link" href="https://www.linkedin.com/in/filipicev">Connect on LinkedIn</a>
       </div>
+      <nav class="index-links work-index" aria-label="Jump to a company">
+        <a href="#sig">Susquehanna</a>
+        <a href="#plaid">Plaid</a>
+        <a href="#multiscale">Multiscale</a>
+        <a href="#zaf">The Zaf Group</a>
+      </nav>
     </div>
-    <section class="charcoal work-section" aria-labelledby="experience">
+    <section class="work-section" id="experience" aria-label="Experience">
       <div class="frame">
-        <div class="work-index">
-          <h2 id="experience">Experience</h2>
-          <nav class="index-links" aria-label="Jump to a company">
-            <a href="#sig">Susquehanna</a>
-            <a href="#plaid">Plaid</a>
-            <a href="#multiscale">Multiscale</a>
-            <a href="#zaf">The Zaf Group</a>
-          </nav>
-        </div>
-
         <article class="work-entry" id="sig" aria-labelledby="sig-title">
+          <figure class="work-photo">
+            <img src="/assets/career/susquehanna-1920.webp"
+              srcset="/assets/career/susquehanna-760.webp 760w, /assets/career/susquehanna-1920.webp 1920w"
+              sizes="(max-width: 620px) 100vw, (max-width: 1509px) 88vw, 1328px"
+              width="1920" height="915" alt="A Susquehanna trader at a desk with several market displays" fetchpriority="high" decoding="async">
+            <figcaption>Susquehanna trading desk <span aria-hidden="true">·</span> <a href="https://sig.com/careers/">Susquehanna</a></figcaption>
+          </figure>
           <header class="work-heading">
-            <h3 id="sig-title">Susquehanna International Group</h3>
+            <h2 id="sig-title">Susquehanna International Group</h2>
             <p class="work-role">Incoming Software Engineering Intern</p>
             <p class="work-meta">Jun–Aug 2027 · Bala Cynwyd, PA</p>
           </header>
-          <div class="work-brand work-brand-sig">
-            <img src="/assets/organizations/sig.svg" alt="" width="488" height="41" decoding="async">
-          </div>
           <div class="work-story">
             <div>
-              <h4>About the company</h4>
+              <h3>About the company</h3>
               <p>Susquehanna is a global quantitative trading firm that trades its own capital across financial markets. Options trading is at the center of its business, and researchers, engineers, and traders work together on its systematic trading strategies.</p>
               <a class="quiet-link" href="https://sig.com/what-we-do/quantitative-trading/">About Susquehanna</a>
             </div>
             <div>
-              <h4>What I’ll work on</h4>
+              <h3>What I’ll work on</h3>
               <p>I’ll join the Trading Systems track in Bala Cynwyd in summer 2027. The role focuses on building low-latency trading software in C++. My previous internships centered on backend workflows and internal tools. I’m looking forward to bringing that experience to systems where performance is part of the problem from the start.</p>
             </div>
           </div>
         </article>
 
         <article class="work-entry" id="plaid" aria-labelledby="plaid-title">
+          <figure class="work-photo">
+            <img src="/assets/career/plaid-1440.webp"
+              srcset="/assets/career/plaid-720.webp 720w, /assets/career/plaid-1440.webp 1440w"
+              sizes="(max-width: 850px) 92vw, (max-width: 1509px) 49vw, 740px"
+              width="1440" height="960" alt="Wooden amphitheater seating surrounded by desks in Plaid’s San Francisco office" loading="lazy" decoding="async">
+            <figcaption>Plaid’s San Francisco headquarters <span aria-hidden="true">·</span> <a href="https://plaid.com/press/">Plaid Press</a></figcaption>
+          </figure>
           <header class="work-heading">
-            <h3 id="plaid-title">Plaid</h3>
+            <h2 id="plaid-title">Plaid</h2>
             <p class="work-role">Software Engineering Intern</p>
             <p class="work-meta">May–Aug 2026 · New York, NY</p>
           </header>
-          <div class="work-brand work-brand-plaid">
-            <img src="/assets/organizations/plaid.png" alt="" width="180" height="180" loading="lazy" decoding="async">
-          </div>
           <div class="work-story">
             <div>
-              <h4>About the company</h4>
+              <h3>About the company</h3>
               <p>Plaid builds the infrastructure that lets people connect their financial accounts to apps. With the account holder’s permission, its APIs share financial data so developers can build services like budgeting tools and payment apps.</p>
               <a class="quiet-link" href="https://plaid.com/how-it-works-for-consumers/">About Plaid</a>
             </div>
             <div>
-              <h4>What I built</h4>
+              <h3>What I built</h3>
               <p>I built an AI agent that found stale or missing engineering documentation. It read merged pull requests, Linear tickets, meeting notes, and Slack conversations to identify what had changed. The agent proposed more than 200 documentation updates per week and included context for each one.</p>
               <p>I also built a review platform with a Go gRPC backend and TiDB. Engineers could edit, approve, and apply proposals, and the platform kept a version history. A scheduled pipeline matched each proposal to the team that owned the documentation and sent engineers personalized recommendations in Slack.</p>
             </div>
@@ -102,22 +106,26 @@
         </article>
 
         <article class="work-entry" id="multiscale" aria-labelledby="multiscale-title">
+          <figure class="work-photo">
+            <img src="/assets/career/multiscale-1440.webp"
+              srcset="/assets/career/multiscale-720.webp 720w, /assets/career/multiscale-1440.webp 1440w"
+              sizes="(max-width: 850px) 92vw, (max-width: 1509px) 49vw, 740px"
+              width="1440" height="883" alt="A cleanroom engineer holds a wafer beside semiconductor fabrication equipment" loading="lazy" decoding="async">
+            <figcaption>Semiconductor fabrication at NIST <span aria-hidden="true">·</span> <a href="https://www.nist.gov/image/making-computer-chips">Curt Suplee / NIST</a></figcaption>
+          </figure>
           <header class="work-heading">
-            <h3 id="multiscale-title">Multiscale Technologies</h3>
+            <h2 id="multiscale-title">Multiscale Technologies</h2>
             <p class="work-role">Software Engineering Intern</p>
             <p class="work-meta">May–Aug 2025 · Seattle, WA</p>
           </header>
-          <div class="work-brand work-brand-multiscale">
-            <img src="/assets/organizations/multiscale.png" alt="" width="192" height="192" loading="lazy" decoding="async">
-          </div>
           <div class="work-story">
             <div>
-              <h4>About the company</h4>
+              <h3>About the company</h3>
               <p>Multiscale Technologies builds AI software for materials research and manufacturing. Its MIND platform brings experimental data, simulations, and materials expertise together so researchers can model and evaluate new materials.</p>
-              <a class="quiet-link" href="https://www.multiscale.ai/">About Multiscale Technologies</a>
+              <a class="quiet-link" href="https://multiscale.ai/">About Multiscale Technologies</a>
             </div>
             <div>
-              <h4>What I built</h4>
+              <h3>What I built</h3>
               <p>I built a chat interface that let users run tools on MIND 3.0 with plain-language requests. The interface connected to authenticated tool execution and showed users feedback as each request ran. The FastAPI backend searched ChromaDB to find the tools most relevant to the request.</p>
               <p>Before calling the SDK, the backend validated the model’s proposed tool call. I evaluated and deployed at least seven open-source models. Refining the prompts and tool definitions cut invalid tool calls by 60%.</p>
             </div>
@@ -125,22 +133,26 @@
         </article>
 
         <article class="work-entry" id="zaf" aria-labelledby="zaf-title">
+          <figure class="work-photo">
+            <img src="/assets/career/zaf-1440.webp"
+              srcset="/assets/career/zaf-720.webp 720w, /assets/career/zaf-1440.webp 1440w"
+              sizes="(max-width: 850px) 92vw, (max-width: 1509px) 49vw, 740px"
+              width="1440" height="854" alt="People working around a table in a glass-walled meeting room" loading="lazy" decoding="async">
+            <figcaption>Photo from The Zaf Group’s company story <span aria-hidden="true">·</span> <a href="https://unsplash.com/photos/group-of-people-having-a-meeting-VBLHICVh-lI">Mario Gogh / Unsplash</a></figcaption>
+          </figure>
           <header class="work-heading">
-            <h3 id="zaf-title">The Zaf Group</h3>
+            <h2 id="zaf-title">The Zaf Group</h2>
             <p class="work-role">Software Engineering Intern</p>
             <p class="work-meta">May–Aug 2023 · Seattle, WA</p>
           </header>
-          <div class="work-brand work-brand-zaf">
-            <img src="/assets/organizations/zaf.png" alt="" width="640" height="102" loading="lazy" decoding="async">
-          </div>
           <div class="work-story">
             <div>
-              <h4>About the company</h4>
+              <h3>About the company</h3>
               <p>The Zaf Group is a family office that acquires and develops family-owned businesses. Its approach is to own those companies for the long term and support their growth.</p>
               <a class="quiet-link" href="https://thezafgroup.com/our-story/">About The Zaf Group</a>
             </div>
             <div>
-              <h4>What I built</h4>
+              <h3>What I built</h3>
               <p>I built an acquisition-screening pipeline using Python, R, and Excel. It automated the collection of company data from the web and used machine learning to evaluate potential acquisition targets. The pipeline evaluated more than 300 companies. It cut data aggregation time by 80%, making it easier to put together a list of companies for review.</p>
             </div>
           </div>
