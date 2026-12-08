@@ -178,14 +178,41 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
   object-fit: cover;
   filter: brightness(.74);
 }
-.bio-intro .bio-backdrop img:first-child { inset: 0 auto 0 0; width: 67%; object-position: 58% 52%; }
-.bio-intro .bio-backdrop .bio-layer-canopy { inset: 0 0 0 auto; width: 48%; object-position: center 55%; }
-.bio-intro .bio-backdrop .bio-layer-math { right: 0; bottom: 0; width: 43%; height: 38%; object-position: center; }
-.bio-work .bio-backdrop img:first-child { left: 0; top: -8%; height: 108%; width: 59%; object-position: center 45%; }
-.bio-work .bio-backdrop img:last-child { right: 0; width: 60%; object-position: center 52%; }
-.bio-work .bio-backdrop .bio-layer-binary { left: 0; bottom: 0; width: 46%; height: 37%; object-position: center 43%; filter: brightness(1.35); }
-.bio-play .bio-backdrop img:first-child { left: 0; width: 54%; object-position: center 30%; }
-.bio-play .bio-backdrop img:last-child { right: 0; top: -8%; height: 108%; width: 69%; object-position: center; }
+.bio-intro { padding-bottom: clamp(12rem, 21vw, 22rem); }
+.bio-intro .bio-backdrop img:first-child { inset: 0 auto 0 0; width: 63%; object-position: 72% center; }
+.bio-intro .bio-layer-canopy { inset: 0 0 0 auto; width: 49%; object-position: center top; }
+.bio-intro .bio-layer-math {
+  right: 0;
+  bottom: 0;
+  width: 47%;
+  height: clamp(13rem, 23vw, 24rem);
+  object-position: center 52%;
+}
+.bio-work { padding-bottom: clamp(17rem, 34vw, 36rem); }
+.bio-work .bio-backdrop img:first-child {
+  inset: 0 0 auto;
+  width: 100%;
+  height: 77%;
+  object-position: center 10%;
+}
+.bio-work .bio-backdrop img:last-child {
+  right: 0;
+  bottom: 0;
+  width: 47%;
+  height: clamp(17rem, 35vw, 37rem);
+  object-position: center 55%;
+}
+.bio-work .bio-backdrop .bio-layer-binary {
+  left: 0;
+  bottom: 0;
+  width: 57%;
+  height: clamp(17rem, 35vw, 37rem);
+  object-position: center 53%;
+  filter: brightness(1.35);
+}
+.bio-play { padding-block: clamp(10rem, 15.5vw, 16rem) clamp(6rem, 12vw, 13rem); }
+.bio-play .bio-backdrop img:first-child { left: 0; width: 49%; object-position: 78% 36%; }
+.bio-play .bio-backdrop img:last-child { right: 0; width: 60%; object-position: center 42%; }
 
 .bio-pair {
   position: relative;
@@ -195,6 +222,10 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
   display: grid;
   grid-template-columns: minmax(0, .88fr) 1.12fr;
   align-items: center;
+}
+.bio-intro .bio-pair, .bio-play .bio-pair {
+  width: min(74%, 66rem);
+  margin-inline: auto 0;
 }
 .bio-work .bio-pair { grid-template-columns: 1.12fr minmax(0, .88fr); }
 .bio-photo {
@@ -420,9 +451,10 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
     --hero-top: 7.5rem;
     --hero-photo-height: clamp(27rem, 112vw, 33rem);
   }
-  .bio-spread { padding-block: 5rem 6.5rem; }
-  .bio-pair, .bio-work .bio-pair {
+  .bio-spread { padding-block: clamp(10rem, 50vw, 19rem) clamp(9rem, 45vw, 17rem); }
+  .bio-pair, .bio-intro .bio-pair, .bio-work .bio-pair, .bio-play .bio-pair {
     width: min(100%, 32rem);
+    margin-inline: auto;
     grid-template-columns: minmax(0, 1fr);
   }
   .bio-photo, .bio-work .bio-photo {
@@ -435,21 +467,30 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
   }
   .bio-work .bio-photo { justify-self: end; }
   .bio-work .bio-copy { margin-inline: 0 8%; }
-  .bio-intro .bio-backdrop img:first-child { height: 31%; width: 100%; z-index: 1; object-position: 53% 55%; }
-  .bio-intro .bio-backdrop .bio-layer-canopy { width: 100%; }
-  .bio-intro .bio-backdrop .bio-layer-math { width: 77%; height: 23%; }
-  .bio-work { padding-block: 7.5rem 9rem; }
-  .bio-work .bio-backdrop img:first-child { width: 100%; object-position: 46% 40%; }
-  .bio-work .bio-backdrop img:last-child {
-    right: 0;
-    bottom: 0;
-    width: 54%;
-    height: 13rem;
-    object-position: center 57%;
+  .bio-intro .bio-backdrop img:first-child {
+    z-index: 1;
+    width: 100%;
+    height: clamp(13rem, 65vw, 23rem);
+    object-position: center;
   }
-  .bio-work .bio-backdrop .bio-layer-binary { width: 57%; height: 14rem; }
-  .bio-play .bio-backdrop img:first-child { width: 100%; }
-  .bio-play .bio-backdrop img:last-child { top: auto; bottom: 0; height: 26%; width: 92%; }
+  .bio-intro .bio-layer-canopy { width: 100%; }
+  .bio-intro .bio-layer-math { width: 88%; height: clamp(10rem, 49vw, 18rem); }
+  .bio-work .bio-backdrop img:first-child { object-position: 46% top; }
+  .bio-work .bio-backdrop img:last-child,
+  .bio-work .bio-backdrop .bio-layer-binary { height: clamp(9rem, 46vw, 18rem); }
+  .bio-play .bio-backdrop img:first-child {
+    z-index: 1;
+    width: 100%;
+    height: clamp(13rem, 65vw, 23rem);
+    object-position: center 35%;
+  }
+  .bio-play .bio-backdrop img:last-child {
+    bottom: 0;
+    width: 100%;
+    height: clamp(10rem, 50vw, 18rem);
+    object-position: center 28%;
+  }
+
   .project-feature, .project-source, .soccer, .ultimate, .project-process dl { grid-template-columns: 1fr; }
   .reading-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .book-art { aspect-ratio: 1; }
