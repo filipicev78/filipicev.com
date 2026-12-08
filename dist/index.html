@@ -3,179 +3,79 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Filip Icev studies computer science and mathematics at Michigan. Explore the places he’s studied and worked.">
-  <meta name="theme-color" content="#102c70">
+  <meta name="description" content="Filip Icev’s personal site, with photos from Ann Arbor and outdoors, projects, and books.">
+  <meta name="theme-color" content="#e7e7e7">
   <meta property="og:title" content="Filip Icev">
-  <meta property="og:description" content="Filip Icev studies computer science and mathematics at Michigan. Explore the places he’s studied and worked.">
+  <meta property="og:description" content="Filip Icev’s personal site, with photos from Ann Arbor and outdoors, projects, and books.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://filipicev.com/">
-  <meta property="og:image" content="https://filipicev.com/assets/portrait.webp">
+  <meta property="og:image" content="https://filipicev.com/assets/dock.webp">
   <link rel="canonical" href="https://filipicev.com/">
   <link rel="icon" href="/assets/fi.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/nimbus-roman-italic.otf" as="font" type="font/otf" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
   <title>Filip Icev</title>
-  <script src="/assets/map.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
+  <header class="site-header site-header-over-photo">
     <div class="wrap header-inner">
-      <a class="wordmark" href="/">Filip Icev</a>
       <nav aria-label="Main navigation">
         <a href="/" aria-current="page">Home</a>
         <a href="/career/">Career</a>
+        <a href="/education/">Education</a>
         <a href="/projects/">Projects</a>
+        <a href="/reading/">Reading</a>
         <a href="/hobbies/">Hobbies</a>
       </nav>
     </div>
   </header>
   <main id="main">
-    <div class="home-blue">
-      <section class="intro wrap" aria-labelledby="intro">
-        <h1 id="intro">From Kirkland<br class="desktop-break"> to Ann Arbor</h1>
-        <div class="intro-copy">
-          <p>I’m Filip, a computer science and math student at Michigan. I’ve worked on applied AI in Seattle and financial software in New York. Next up is Susquehanna.</p>
-          <a href="/career/" class="hero-link">Career &amp; education</a>
-        </div>
-      </section>
-
-      <section class="wrap map-section" aria-labelledby="map-title" data-map>
-        <div class="map-shell">
-          <div class="map-header">
-            <h2 id="map-title">Where I’ve studied and worked</h2>
-            <p id="map-instructions">Select a logo for details. Zoom in to pan.</p>
-          </div>
-          <div class="map-view" aria-describedby="map-instructions" tabindex="0">
-            <div class="map-plane">
-              <img class="basemap" src="/assets/north-america.webp" alt="" width="2000" height="980" fetchpriority="high" draggable="false">
-              <span class="geo-label geo-canada">Canada</span>
-              <span class="geo-label geo-us">United States</span>
-              <span class="geo-label geo-pacific">Pacific Ocean</span>
-              <span class="geo-label geo-atlantic">Atlantic Ocean</span>
-              <div class="map-pin pin-eps" style="--x:13.32%;--y:21.8%">
-                <a class="map-card" data-stop="kirkland" href="#stop-kirkland">
-                  <span class="org-mark org-eps"><img src="/assets/organizations/eps.png" alt="" width="40" height="40"></span>
-                  <span><strong>Eastside Prep</strong></span>
-                </a>
-              </div>
-              <div class="map-pin pin-michigan" style="--x:71.6%;--y:40.4%">
-                <a class="map-card" data-stop="ann-arbor" href="#stop-ann-arbor">
-                  <span class="org-mark org-michigan"><img src="/assets/organizations/michigan.png" alt="" width="40" height="40"></span>
-                  <span><strong>Michigan</strong></span>
-                </a>
-              </div>
-              <div class="map-pin pin-multiscale" style="--x:13.13%;--y:22.04%">
-                <a class="map-card" data-stop="seattle" href="#stop-seattle">
-                  <span class="org-mark org-multiscale"><img src="/assets/organizations/multiscale.png" alt="" width="40" height="40"></span>
-                  <span><strong>Multiscale</strong></span>
-                </a>
-              </div>
-              <div class="map-pin pin-plaid" style="--x:86.35%;--y:45.82%">
-                <a class="map-card" data-stop="new-york" href="#stop-new-york">
-                  <span class="org-mark org-plaid"><img src="/assets/organizations/plaid.png" alt="" width="40" height="40"></span>
-                  <span><strong>Plaid</strong></span>
-                </a>
-              </div>
-              <div class="map-pin pin-sig" style="--x:84.5%;--y:48.25%">
-                <a class="map-card" data-stop="sig" href="#stop-sig">
-                  <span class="org-mark org-sig"><img src="/assets/organizations/sig.svg" alt="" width="40" height="40"></span>
-                  <span><strong>SIG</strong> <small class="pin-incoming">Incoming</small></span>
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="map-bar">
-            <nav class="map-index" aria-label="Map locations">
-              <a href="#stop-kirkland" data-stop="kirkland">Eastside Prep</a>
-              <a href="#stop-ann-arbor" data-stop="ann-arbor">Michigan</a>
-              <a href="#stop-seattle" data-stop="seattle">Multiscale</a>
-              <a href="#stop-new-york" data-stop="new-york">Plaid</a>
-              <a href="#stop-sig" data-stop="sig">SIG</a>
-            </nav>
-            <div class="map-tools" aria-label="Map zoom controls" hidden>
-              <button type="button" data-action="out" aria-label="Zoom out"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 12h12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-              <button type="button" data-action="in" aria-label="Zoom in"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 12h12M12 6v12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-              <button type="button" data-action="reset" aria-label="Reset map view"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-            </div>
-          </div>
-          <div class="map-details">
-              <article id="stop-kirkland" class="stop-detail">
-                <div class="detail-identity">
-                  <span class="org-mark org-eps"><img src="/assets/organizations/eps.png" alt="" width="40" height="40"></span>
-                  <div><h3>Eastside Preparatory School</h3><p class="muted">Kirkland, WA · 2016–2024</p></div>
-                </div>
-                <div class="detail-story">
-                  <p class="detail-role">Class of 2024</p>
-                  <p>I spent eight years at Eastside Prep in Kirkland. I played ultimate and soccer for the Eagles before graduating in 2024.</p>
-                  <a class="text-link" href="/career/#eastside-prep">View career entry</a>
-                </div>
-              </article>
-              <article id="stop-ann-arbor" class="stop-detail">
-                <div class="detail-identity">
-                  <span class="org-mark org-michigan"><img src="/assets/organizations/michigan.png" alt="" width="40" height="40"></span>
-                  <div><h3>University of Michigan</h3><p class="muted">Ann Arbor, MI · 2024–present</p></div>
-                </div>
-                <div class="detail-story">
-                  <p class="detail-role">Computer Science & Mathematics</p>
-                  <p>I study computer science and mathematics in Ann Arbor. My coursework brings together systems, machine learning, and the math behind them.</p>
-                  <a class="text-link" href="/career/#michigan">View career entry</a>
-                </div>
-              </article>
-              <article id="stop-seattle" class="stop-detail">
-                <div class="detail-identity">
-                  <span class="org-mark org-multiscale"><img src="/assets/organizations/multiscale.png" alt="" width="40" height="40"></span>
-                  <div><h3>Multiscale Technologies</h3><p class="muted">Seattle, WA</p></div>
-                </div>
-                <div class="detail-story">
-                  <p class="detail-role">Software Engineering Intern</p>
-                  <p>I returned to the Seattle area for a software engineering internship, working with large language models on tools that connect AI to real-world systems.</p>
-                  <a class="text-link" href="/career/#multiscale">View career entry</a>
-                </div>
-              </article>
-              <article id="stop-new-york" class="stop-detail">
-                <div class="detail-identity">
-                  <span class="org-mark org-plaid"><img src="/assets/organizations/plaid.png" alt="" width="40" height="40"></span>
-                  <div><h3>Plaid</h3><p class="muted">New York, NY</p></div>
-                </div>
-                <div class="detail-story">
-                  <p class="detail-role">Software Engineering Intern</p>
-                  <p>I interned in software engineering in New York at Plaid, which builds the infrastructure that connects financial apps to accounts and financial data.</p>
-                  <a class="text-link" href="/career/#plaid">View career entry</a>
-                </div>
-              </article>
-              <article id="stop-sig" class="stop-detail">
-                <div class="detail-identity">
-                  <span class="org-mark org-sig"><img src="/assets/organizations/sig.svg" alt="" width="40" height="40"></span>
-                  <div><h3>Susquehanna International Group</h3><p class="muted">Philadelphia area, PA</p></div>
-                </div>
-                <div class="detail-story">
-                  <p class="detail-role">Incoming</p>
-                  <p>I’m joining Susquehanna International Group (SIG), a quantitative trading firm. Company office in Bala Cynwyd, just outside Philadelphia.</p>
-                  <a class="text-link" href="/career/#sig">View career entry</a>
-                </div>
-              </article>
-          </div>
-          <span class="sr-only" role="status" data-map-status></span>
-        </div>
-        <p class="map-credit">Map data from <a href="https://www.naturalearthdata.com/">Natural Earth</a>.</p>
-      </section>
-    </div>
-
-    <section class="wrap about" aria-labelledby="about-title">
-      <figure class="about-photo">
-        <img src="/assets/portrait.webp" alt="Filip hiking in a red jacket below a rock wall" loading="lazy" decoding="async">
-      </figure>
-      <div class="about-copy">
-        <h2 id="about-title">A little about me</h2>
-        <p>I grew up in Kirkland, Washington, and moved to Ann Arbor for college. I like the overlap between computer science and math, especially when it helps me understand what a system is doing under the hood.</p>
-        <p>Outside class, I’ve been building BookGamez, a crossword based on books you’ve read. I also play ultimate and soccer, and get out hiking or skiing when I can.</p>
-        <div class="about-links">
-          <a class="text-link" href="/projects/">See my projects</a>
-          <a class="text-link" href="/hobbies/">See my hobbies</a>
-        </div>
+    <section class="home-hero" aria-labelledby="home-title">
+      <img src="/assets/dock-extended-sky.png" alt="Filip walking along a dock in a black-and-white photograph" width="1546" height="1237" fetchpriority="high" decoding="async">
+      <div class="wrap hero-heading">
+        <h1 id="home-title">Filip Icev</h1>
       </div>
     </section>
+
+    <div class="wrap">
+      <div class="home-story">
+        <section class="story-spread story-intro" aria-labelledby="intro-title">
+          <div class="story-copy">
+            <h2 id="intro-title">Hi, I’m Filip.</h2>
+            <p>I’m from Kirkland, Washington, and now I study computer science and math at the University of Michigan in Ann Arbor. I’ve loved both since I was a kid.</p>
+            <a class="text-link" href="/education/">School</a>
+          </div>
+          <figure class="story-portrait"><img src="/assets/evening-portrait.webp" alt="Filip in a pale blue shirt near the water at dusk" width="687" height="1031" loading="lazy" decoding="async"></figure>
+          <div class="story-family">
+            <img src="/assets/family-beach.webp" alt="Filip and family standing on a beach at dusk" width="1180" height="786" loading="lazy" decoding="async">
+            <img src="/assets/by-the-window.webp" alt="Two people beside a curtained window" width="773" height="1031" loading="lazy" decoding="async">
+            <img src="/assets/macedonia.webp" alt="Filip with family by the water in Macedonia" width="1500" height="1004" loading="lazy" decoding="async">
+          </div>
+        </section>
+
+        <section class="story-spread story-work" aria-labelledby="work-title">
+          <div class="story-copy">
+            <h2 id="work-title">Internships</h2>
+            <p>I’ve done three software engineering internships so far, at The Zaf Group, Multiscale Technologies, and Plaid. In summer 2027, I’ll be interning at Susquehanna International Group.</p>
+            <a class="text-link" href="/career/">What I worked on</a>
+          </div>
+          <a class="story-city" href="/education/#michigan" aria-label="Education at Michigan"><img src="/assets/ann-arbor-night.webp" alt="" width="773" height="1031" loading="lazy" decoding="async"></a>
+        </section>
+
+        <section class="story-spread story-play" aria-labelledby="play-title">
+          <div class="story-copy">
+            <h2 id="play-title">Outside class</h2>
+            <p>I love playing ultimate and soccer, reading, and working on my own projects. I also try to get out hiking and skiing whenever I can.</p>
+            <div class="story-links"><a class="text-link" href="/hobbies/">Hobbies</a><a class="text-link" href="/reading/">Reading</a><a class="text-link" href="/projects/">Projects</a></div>
+          </div>
+          <a class="story-field" href="/hobbies/#ultimate" aria-label="Ultimate photos"><img src="/assets/ultimate-huddle.webp" alt="" width="1180" height="786" loading="lazy" decoding="async"></a>
+          <a class="story-lake" href="/hobbies/#outdoors" aria-label="Hiking photos"><img src="/assets/mountain-lake.webp" alt="" width="776" height="1031" loading="lazy" decoding="async"></a>
+          <a class="story-snow" href="/hobbies/#outdoors" aria-label="Skiing photos"><img src="/assets/ski-panorama.webp" alt="" width="1180" height="664" loading="lazy" decoding="async"></a>
+        </section>
+      </div>
+    </div>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">

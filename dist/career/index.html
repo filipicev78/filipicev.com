@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Filip Icev’s education at Michigan and Eastside Prep, engineering internships at Plaid and Multiscale, and incoming role at SIG.">
-  <meta name="theme-color" content="#102c70">
+  <meta name="description" content="Filip Icev’s engineering experience at Plaid, Multiscale Technologies, and The Zaf Group, and incoming internship at Susquehanna.">
+  <meta name="theme-color" content="#e7e7e7">
   <meta property="og:title" content="Career · Filip Icev">
-  <meta property="og:description" content="Filip Icev’s education at Michigan and Eastside Prep, engineering internships at Plaid and Multiscale, and incoming role at SIG.">
+  <meta property="og:description" content="Filip Icev’s engineering experience at Plaid, Multiscale Technologies, and The Zaf Group, and incoming internship at Susquehanna.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://filipicev.com/career/">
   <meta property="og:image" content="https://filipicev.com/assets/portrait.webp">
@@ -15,6 +15,12 @@
   <link rel="preload" href="/assets/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
   <title>Career · Filip Icev</title>
+  <script>
+    // Preserve links to school entries from before the Education page was added.
+    if (["#education", "#michigan", "#eastside-prep"].includes(location.hash)) {
+      location.replace("/education/" + (location.hash === "#education" ? "#schools" : location.hash));
+    }
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -24,89 +30,86 @@
       <nav aria-label="Main navigation">
         <a href="/">Home</a>
         <a href="/career/" aria-current="page">Career</a>
+        <a href="/education/">Education</a>
         <a href="/projects/">Projects</a>
+        <a href="/reading/">Reading</a>
         <a href="/hobbies/">Hobbies</a>
       </nav>
     </div>
   </header>
   <main id="main">
-    <div class="wrap inner-page">
-      <section class="page-intro">
-        <h1>Career &amp; education</h1>
-        <p>I study computer science and math at the University of Michigan. My engineering experience spans applied AI and financial software, with Susquehanna coming up next.</p>
-        <a class="text-link" href="https://www.linkedin.com/in/filipicev">Connect on LinkedIn</a>
+    <div class="wrap career-page">
+      <section class="career-intro" aria-labelledby="career-title">
+        <h1 id="career-title">Career</h1>
+        <div>
+          <p>I study computer science at the University of Michigan and build tools that take manual work out of technical workflows. My internships have taken me from screening acquisitions to building plain-language interfaces and keeping engineering documentation current. In summer 2027, I’ll join Susquehanna’s Trading Systems track as a software engineering intern.</p>
+          <a class="text-link" href="https://www.linkedin.com/in/filipicev">Connect on LinkedIn</a>
+        </div>
       </section>
 
-      <section class="career-section" aria-labelledby="experience">
+      <section class="experience" aria-labelledby="experience">
         <h2 id="experience">Experience</h2>
-        <div>
-          <article class="career-entry" id="sig">
-            <span class="org-mark org-sig"><img src="/assets/organizations/sig.svg" alt="" width="40" height="40"></span>
-            <div class="career-story">
-              <h3>Susquehanna International Group</h3>
-              <p class="detail-role">Incoming</p>
-              <p>I’m joining Susquehanna International Group (SIG), a quantitative trading firm. Company office in Bala Cynwyd, just outside Philadelphia.</p>
-              <p class="muted">View <a href="https://sig.com/who-we-are/office-locations/bala/">SIG’s Bala Cynwyd office</a>.</p>
-            </div>
-            <p class="career-place">Philadelphia area, PA</p>
-          </article>
-          <article class="career-entry" id="plaid">
-            <span class="org-mark org-plaid"><img src="/assets/organizations/plaid.png" alt="" width="40" height="40"></span>
-            <div class="career-story">
-              <h3>Plaid</h3>
-              <p class="detail-role">Software Engineering Intern</p>
-              <p>I interned in software engineering in New York at Plaid, which builds the infrastructure that connects financial apps to accounts and financial data.</p>
-              <p class="muted">Industry focus · Financial data and infrastructure</p>
-            </div>
-            <p class="career-place">New York, NY</p>
-          </article>
-          <article class="career-entry" id="multiscale">
-            <span class="org-mark org-multiscale"><img src="/assets/organizations/multiscale.png" alt="" width="40" height="40"></span>
-            <div class="career-story">
-              <h3>Multiscale Technologies</h3>
-              <p class="detail-role">Software Engineering Intern</p>
-              <p>I returned to the Seattle area for a software engineering internship, working with large language models on tools that connect AI to real-world systems.</p>
-              <p class="muted">Work focus · LLMs and applied AI tools</p>
-            </div>
-            <p class="career-place">Seattle, WA</p>
-          </article>
-        </div>
-      </section>
 
-      <section class="career-section" aria-labelledby="education">
-        <h2 id="education">Education</h2>
-        <div>
-          <article class="career-entry" id="michigan">
-            <span class="org-mark org-michigan"><img src="/assets/organizations/michigan.png" alt="" width="40" height="40"></span>
-            <div class="career-story">
-              <h3>University of Michigan</h3>
-              <p class="detail-role">Computer Science & Mathematics</p>
-              <p>I study computer science and mathematics in Ann Arbor. My coursework brings together systems, machine learning, and the math behind them.</p>
-              <dl class="study-list">
-                <div><dt>Systems</dt><dd>Operating Systems, Computer Organization, Advanced Operating Systems Projects</dd></div>
-                <div><dt>Computer science</dt><dd>Machine Learning, Data Structures and Algorithms, Theoretical Computer Science</dd></div>
-                <div><dt>Mathematics</dt><dd>Applied Linear Algebra, Probability, Multivariable Calculus</dd></div>
-              </dl>
-            </div>
-            <p class="career-place">Ann Arbor, MI · 2024–present</p>
-          </article>
-          <article class="career-entry" id="eastside-prep">
-            <span class="org-mark org-eps"><img src="/assets/organizations/eps.png" alt="" width="40" height="40"></span>
-            <div class="career-story">
-              <h3>Eastside Preparatory School</h3>
-              <p class="detail-role">Class of 2024</p>
-              <p>I spent eight years at Eastside Prep in Kirkland. I played ultimate and soccer for the Eagles before graduating in 2024.</p>
-              <p><a class="text-link" href="/hobbies/#ultimate">See photos from ultimate and soccer</a></p>
-            </div>
-            <p class="career-place">Kirkland, WA · 2016–2024</p>
-          </article>
-        </div>
-      </section>
+        <article class="experience-entry" id="sig" aria-labelledby="sig-title">
+          <div class="experience-logo experience-logo-sig">
+            <img src="/assets/organizations/sig.svg" alt="" width="488" height="41">
+          </div>
+          <div class="experience-story">
+            <header>
+              <h3 id="sig-title">Susquehanna International Group</h3>
+              <div class="experience-role">Incoming Software Engineering Intern</div>
+              <div class="experience-meta">Jun–Aug 2027 <span aria-hidden="true">·</span> Bala Cynwyd, PA</div>
+            </header>
+            <p>I’ll join Susquehanna’s Trading Systems track in <a href="https://sig.com/who-we-are/office-locations/bala/">Bala Cynwyd</a> in summer 2027. The internship focuses on software engineering for trading systems in C++.</p>
+            <p>My recent internships focused on internal tools and backend workflows. I’m looking forward to bringing that experience to a different kind of engineering work at Susquehanna.</p>
+          </div>
+        </article>
 
-      <div class="education-photos">
-        <figure><img src="/assets/graduation.webp" alt="Filip and family posing together at graduation" loading="lazy" decoding="async"><figcaption>Eastside Prep graduation, 2024</figcaption></figure>
-        <figure><img src="/assets/ann-arbor.webp" alt="Filip and friends in Michigan colors at a football game" loading="lazy" decoding="async"><figcaption>Game day in Ann Arbor</figcaption></figure>
-      </div>
+        <article class="experience-entry" id="plaid" aria-labelledby="plaid-title">
+          <div class="experience-logo experience-logo-plaid">
+            <img src="/assets/organizations/plaid.png" alt="" width="180" height="180" loading="lazy">
+          </div>
+          <div class="experience-story">
+            <header>
+              <h3 id="plaid-title">Plaid</h3>
+              <div class="experience-role">Software Engineering Intern</div>
+              <div class="experience-meta">May–Aug 2026 <span aria-hidden="true">·</span> New York, NY</div>
+            </header>
+            <p>I built an AI agent to find stale or missing engineering documentation. It drew on merged pull requests, Linear tickets, meeting notes, and Slack conversations to propose more than 200 updates a week, with context on what had changed.</p>
+            <p>I built a review platform with a Go gRPC backend and TiDB so engineers could edit, approve, and apply proposed changes while keeping a version history. A scheduled pipeline matched each proposal to the team responsible and sent engineers personalized recommendations in Slack.</p>
+          </div>
+        </article>
+
+        <article class="experience-entry" id="multiscale" aria-labelledby="multiscale-title">
+          <div class="experience-logo experience-logo-multiscale">
+            <img src="/assets/organizations/multiscale.png" alt="" width="192" height="192" loading="lazy">
+          </div>
+          <div class="experience-story">
+            <header>
+              <h3 id="multiscale-title">Multiscale Technologies</h3>
+              <div class="experience-role">Software Engineering Intern</div>
+              <div class="experience-meta">May–Aug 2025 <span aria-hidden="true">·</span> Seattle, WA</div>
+            </header>
+            <p>I built a way for users to run tools on MIND 3.0, Multiscale’s data and modeling platform, from plain-language requests. I connected the chat interface to authenticated tool execution and showed users feedback as each request ran.</p>
+            <p>The FastAPI backend retrieved relevant tools from ChromaDB and validated model outputs before calling the SDK. I evaluated and deployed at least seven open-source models. Refining the prompts and tool definitions cut invalid tool calls by 60%.</p>
+          </div>
+        </article>
+
+        <article class="experience-entry" id="zaf" aria-labelledby="zaf-title">
+          <div class="experience-logo experience-logo-zaf">
+            <img src="/assets/organizations/zaf.png" alt="" width="640" height="102" loading="lazy">
+          </div>
+          <div class="experience-story">
+            <header>
+              <h3 id="zaf-title">The Zaf Group</h3>
+              <div class="experience-role">Software Engineering Intern</div>
+              <div class="experience-meta">May–Aug 2023 <span aria-hidden="true">·</span> Seattle, WA</div>
+            </header>
+            <p>I built a pipeline in Python, R, and Excel to help screen potential acquisitions. It automated the collection of company data from the web and used machine learning to evaluate acquisition targets.</p>
+            <p>The pipeline evaluated more than 300 companies and cut data aggregation time by 80%, reducing the manual work needed to put together a list of companies to review.</p>
+          </div>
+        </article>
+      </section>
     </div>
   </main>
   <footer class="site-footer">
