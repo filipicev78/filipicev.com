@@ -108,7 +108,7 @@
   padding-top: var(--work-section-space);
   border-top: 1px solid var(--rule);
 }
-.work-entry:nth-of-type(3) {
+.work-entry:nth-of-type(even) {
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.24fr);
   grid-template-areas: "heading brand" "story brand";
 }
@@ -316,6 +316,11 @@
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas: "brand" "heading" "story";
   }
+  .work-brand img {
+    width: min(86%, 34rem);
+    margin-inline: 0 auto;
+  }
+  .work-entry:nth-of-type(even) .work-brand img { margin-inline: auto 0; }
   .reading-mast { gap: 5%; }
 }
 
