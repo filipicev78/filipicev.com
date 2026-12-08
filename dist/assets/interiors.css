@@ -108,28 +108,44 @@
   padding-top: var(--work-section-space);
   border-top: 1px solid var(--rule);
 }
-.work-entry:nth-child(3) {
+.work-entry:nth-of-type(3) {
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.24fr);
   grid-template-areas: "heading photo" "story photo";
 }
-.work-entry:first-child {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  grid-template-areas: "photo photo" "heading story";
-  grid-template-rows: auto auto;
-}
-.work-photo { grid-area: photo; align-self: center; min-width: 0; }
-.work-photo img {
-  aspect-ratio: 1.45;
+.work-hero { margin-bottom: clamp(2rem, 5vw, 4.5rem); }
+.work-hero img {
+  aspect-ratio: 2.7;
   object-fit: cover;
-  object-position: var(--work-crop, center);
+  object-position: 50% 61%;
   background: var(--mid);
 }
-#sig .work-photo img { --work-crop: 67% 49%; aspect-ratio: 2.55; }
-#plaid .work-photo img { --work-crop: 65% 48%; }
-#multiscale .work-photo img { --work-crop: 73% center; }
-#zaf .work-photo img { --work-crop: 28% center; }
-.work-photo figcaption { color: var(--muted); line-height: 1.45; }
-.work-photo figcaption a { text-underline-offset: .17em; }
+.work-photo,
+.work-brand { grid-area: photo; align-self: center; min-width: 0; }
+.work-photo > img {
+  aspect-ratio: 1.65;
+  object-fit: cover;
+  object-position: 67% center;
+  background: var(--mid);
+}
+.work-photo-brand {
+  padding: clamp(.8rem, 2vw, 1.3rem) clamp(1rem, 2.7vw, 2rem);
+  background: #223b71;
+}
+.work-photo-brand img { width: min(100%, 15rem); }
+.work-brand {
+  display: grid;
+  place-items: center;
+  min-height: clamp(10rem, 18vw, 17rem);
+  padding: clamp(1.5rem, 5vw, 4.5rem);
+  border: 1px solid var(--rule);
+  background: #f4f4f2;
+}
+.work-brand img { width: min(100%, 25rem); }
+#plaid .work-brand img { width: min(100%, 15rem); }
+.work-photo figcaption,
+.work-hero figcaption { color: var(--muted); line-height: 1.45; }
+.work-photo figcaption a,
+.work-hero figcaption a { text-underline-offset: .17em; }
 
 .work-heading { grid-area: heading; }
 .career-interior .work-heading h2 {
@@ -147,7 +163,6 @@
 }
 .work-story p + p { margin-top: .7rem; }
 .work-story .quiet-link { font-size: .875rem; }
-.work-entry:first-child .work-heading { max-width: 39rem; }
 
 .school-mast {
   position: relative;
@@ -316,7 +331,6 @@
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas: "photo" "heading" "story";
   }
-  .work-photo img { aspect-ratio: 1.8; }
   .reading-mast { gap: 5%; }
 }
 
@@ -331,10 +345,10 @@
   .project-opening h1 { grid-row: auto; }
   .work-mast { padding-top: 1.55rem; }
   .work-index { gap: 0 1rem; margin-top: .25rem; }
-  #sig .work-photo img { aspect-ratio: 1.52; }
-  #sig .work-photo { margin-inline: calc(-1 * var(--edge)); }
-  #sig .work-photo figcaption { margin-inline: var(--edge); }
-  .work-photo img { aspect-ratio: 1.5; }
+  .work-hero { margin-inline: calc(-1 * var(--edge)); }
+  .work-hero img { aspect-ratio: 1.72; }
+  .work-hero figcaption { margin-inline: var(--edge); }
+  .work-photo > img { aspect-ratio: 1.5; }
   .school-opening { padding-block: 0; }
   .school-opening .index-links { row-gap: 0; }
   .school-photo img { aspect-ratio: 1.32; object-position: center 38%; }
