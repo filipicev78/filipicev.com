@@ -159,7 +159,6 @@
 .school-opening { padding-top: clamp(1rem, 3vw, 3rem); }
 .education-interior { --rise: 0rem; }
 .school-opening .page-summary { max-width: 46ch; margin-top: 1.5rem; }
-.school-opening .index-links { margin-top: 1rem; }
 .school-photo { align-self: start; }
 .school-photo img { aspect-ratio: .98; object-fit: cover; object-position: center 48%; }
 .school-photo figcaption { color: var(--muted); }
@@ -167,20 +166,20 @@
 .school-entry {
   display: grid;
   grid-template-columns: minmax(0, 1.23fr) minmax(0, 1fr);
-  gap: clamp(2rem, 8vw, 7.5rem);
+  gap: clamp(1.5rem, 3vw, 3rem) clamp(2rem, 8vw, 7.5rem);
   padding-block: 2.5rem;
   border-top: 1px solid var(--dark-rule);
 }
 .school-copy h3 { margin-block: .65rem .8rem; }
-.school-entry figure { align-self: center; }
+.school-copy p + p { margin-top: .8rem; }
+.school-entry figure { align-self: start; }
 .school-entry figure img { aspect-ratio: 1.5; object-fit: cover; }
-.coursework { margin: 1.5rem 0 0; }
-.coursework > div { display: grid; grid-template-columns: minmax(6.5rem, 27%) 1fr; gap: .85rem; padding-block: .8rem; border-top: 1px solid var(--dark-rule); }
-.coursework dt { font-weight: 600; padding-top: .16rem; }
+.school-coursework { grid-column: 1 / -1; }
+.school-coursework h4 { margin-bottom: .8rem; font-size: 1.12rem; }
+.coursework { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(1.5rem, 5vw, 4rem); margin: 0; }
+.coursework > div { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: .75rem; padding-block: .7rem; border-top: 1px solid var(--dark-rule); }
+.coursework dt { font-weight: 600; font-variant-numeric: tabular-nums; }
 .coursework dd { color: var(--dark-muted); }
-.campus-strip { display: grid; grid-template-columns: 1fr 1.45fr 1fr; gap: clamp(.5rem, 2vw, 1.5rem); margin-top: 1rem; }
-.campus-strip img { width: 100%; height: clamp(10rem, 27vw, 26rem); object-fit: cover; }
-.campus-strip figure:nth-child(2) img { filter: grayscale(1); }
 
 .project-mast { position: relative; padding-top: clamp(3rem, 7vw, 6rem); }
 .project-opening { display: grid; grid-template-columns: 1.2fr 1fr; column-gap: clamp(1rem, 5vw, 5rem); align-items: end; margin-bottom: clamp(1.75rem, 4vw, 3.5rem); }
@@ -329,9 +328,9 @@
   .work-hero img { aspect-ratio: 1.72; }
   .work-hero figcaption { margin-inline: var(--edge); }
   .school-opening { padding-block: 0; }
-  .school-opening .index-links { row-gap: 0; }
   .school-photo img { aspect-ratio: 1.32; object-position: center 38%; }
   .school-entry { gap: 1.25rem; }
+  .coursework { grid-template-columns: 1fr; }
   .interior .puzzle-panel { border-left: 0; border-top: 1px solid var(--rule); }
   .project-notes dl { grid-template-columns: 1fr; }
   .project-notes dl > div { border-bottom: 0; }
