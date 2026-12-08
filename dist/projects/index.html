@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Personal software projects by Filip Icev, including BookGamez.">
+  <meta name="description" content="Things Filip Icev builds for fun, including BookGamez and this website.">
   <meta name="theme-color" content="#e7e7e7">
   <meta property="og:title" content="Projects · Filip Icev">
-  <meta property="og:description" content="Personal software projects by Filip Icev, including BookGamez.">
+  <meta property="og:description" content="Things Filip Icev builds for fun, including BookGamez and this website.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://filipicev.com/projects/">
-  <meta property="og:image" content="https://filipicev.com/assets/dock.webp">
+  <meta property="og:image" content="https://filipicev.com/assets/projects-vintage-4.png">
   <link rel="canonical" href="https://filipicev.com/projects/">
   <link rel="icon" href="/assets/yin-yang.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
-  <link rel="stylesheet" href="/assets/interiors.css?v=050302dbe2">
+  <link rel="stylesheet" href="/assets/interiors.css?v=4c2a54f9be">
   <title>Projects · Filip Icev</title>
 </head>
 <body class="interior projects-interior">
@@ -32,51 +32,44 @@
     </div>
   </header>
   <main id="main" tabindex="-1">
-    <div class="frame project-mast">
-      <div class="project-opening">
-        <div>
-          <h1>Projects</h1>
-          <p class="page-summary">Personal software projects, including a crossword that draws clues from the books you’ve read.</p>
-          <a class="quiet-link" href="https://github.com/filipicev78">GitHub profile</a>
-        </div>
-        <figure class="project-photo">
-          <img src="/assets/projects-vintage-4.png" alt="Black-and-white pixel art of two hands reaching toward each other through a retro computer window" width="447" height="447" decoding="async">
-        </figure>
+    <div class="frame project-opening">
+      <div>
+        <h1>Projects</h1>
+        <p class="page-summary">Stuff I’ve built for fun. A game for people who read, a home for the photos I keep coming back to, and an excuse to play around with code.</p>
       </div>
-      <section class="project-spread" aria-labelledby="bookgamez">
-        <div class="project-copy">
-          <h2 id="bookgamez">BookGamez</h2>
-          <p>I kept forgetting details from books I’d finished, so I made a crossword out of them. Add a few books to your shelf and BookGamez pulls clues from those titles.</p>
-          <a class="quiet-link" href="/reading/">Browse my BookGamez shelf</a>
-          <p class="project-stack">Next.js · Supabase · Google Books</p>
+      <figure class="project-photo">
+        <img src="/assets/projects-vintage-4.png" alt="Black-and-white pixel art of two hands reaching toward each other through a retro computer window" width="447" height="447" fetchpriority="high" decoding="async">
+      </figure>
+    </div>
+    <section class="frame project-spread" aria-labelledby="bookgamez">
+      <div class="project-copy">
+        <h2 id="bookgamez">BookGamez</h2>
+        <p>I kept forgetting the little details from books I’d finished, so I turned my bookshelf into a game. BookGamez makes crosswords from the books you’ve read. Some clues take you right back to a scene you loved. Others make you wonder how much you remember at all.</p>
+        <a class="quiet-link" href="https://github.com/filipicev78/bookgamez">BookGamez on GitHub <span class="project-link-note">(private)</span></a>
+      </div>
+      <figure class="project-crossword" aria-label="A sample crossword with the words BOOK, OPEN, and PAGE" role="img">
+        <div class="puzzle-grid">
+          <span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="letter"><small>1</small>B</span><span class="letter"><small>2</small>O</span><span class="letter">O</span><span class="letter">K</span>
+          <span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="letter">P</span><span class="blank"></span><span class="blank"></span>
+          <span class="blank"></span><span class="letter"><small>3</small>P</span><span class="letter">A</span><span class="letter">G</span><span class="letter">E</span><span class="blank"></span><span class="blank"></span>
+          <span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="letter">N</span><span class="blank"></span><span class="blank"></span>
+          <span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="blank"></span>
         </div>
-        <div class="puzzle-panel" role="img" aria-label="Sample BookGamez crossword with the words BOOK, OPEN, and PAGE">
-          <div aria-hidden="true">
-            <div class="puzzle-title">Sample crossword</div>
-            <div class="puzzle-grid">
-              <span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="letter"><small>1</small>B</span><span class="letter"><small>2</small>O</span><span class="letter">O</span><span class="letter">K</span>
-              <span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="letter">P</span><span class="blank"></span><span class="blank"></span>
-              <span class="blank"></span><span class="letter"><small>3</small>P</span><span class="letter">A</span><span class="letter">G</span><span class="letter">E</span><span class="blank"></span><span class="blank"></span>
-              <span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="letter">N</span><span class="blank"></span><span class="blank"></span>
-              <span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="blank"></span>
-            </div>
-            <div class="puzzle-clue"><strong>1 Across</strong> Something you might get lost in</div>
+      </figure>
+    </section>
+    <section class="charcoal project-site" aria-labelledby="site-project">
+      <div class="frame project-spread">
+        <div class="project-copy">
+          <h2 id="site-project">This website</h2>
+          <p>I built this site to give my favorite photos, books, and stories somewhere to live. It started with the black-and-white dock photo on the homepage. I liked how much the photo said on its own, and I’ve had fun seeing how much of that mood I could carry through the rest of the site.</p>
+          <div class="project-links">
+            <a class="quiet-link" href="/">Explore the homepage</a>
+            <a class="quiet-link" href="https://github.com/filipicev78/filipicev.com">Browse the source</a>
           </div>
         </div>
-      </section>
-    </div>
-    <section class="charcoal dark-rise" aria-labelledby="prototype-heading">
-      <div class="frame project-notes">
-        <h2 id="prototype-heading">How the prototype works</h2>
-        <dl>
-          <div><dt>Build a shelf</dt><dd>Search Google Books by title or author. Save books to a private shelf backed by Supabase.</dd></div>
-          <div><dt>Collect clues by book</dt><dd>Clues stay tied to their source title. Once a book has clues, the same set can be used for other readers who add it.</dd></div>
-          <div><dt>Build a crossword</dt><dd>The puzzle draws on several books from your shelf. Each clue can show its source title, so you can see where it came from.</dd></div>
-        </dl>
-        <div class="site-notes">
-          <h2 id="site-project">This website</h2>
-          <p>A static portfolio with a photo-led homepage and separate sections for my work, education, reading, and time outdoors.<br><a class="quiet-link" href="https://github.com/filipicev78/filipicev.com">Browse the source</a></p>
-        </div>
+        <a class="project-site-photo" href="/" aria-label="Explore the homepage">
+          <img src="/assets/dock.webp" alt="" width="1546" height="1031" loading="lazy" decoding="async">
+        </a>
       </div>
     </section>
   </main>
