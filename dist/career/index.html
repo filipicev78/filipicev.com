@@ -13,7 +13,7 @@
   <link rel="icon" href="/assets/fi.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
-  <link rel="stylesheet" href="/assets/interiors.css?v=ee408fc0a6">
+  <link rel="stylesheet" href="/assets/interiors.css?v=6a25e07544">
   <title>Career · Filip Icev</title>
   <script>
     // Preserve links to school entries from before the Education page was added.
@@ -99,8 +99,8 @@
             </div>
             <div>
               <h3>What I built</h3>
-              <p>I built an AI agent that found stale or missing engineering documentation. It read merged pull requests, Linear tickets, meeting notes, and Slack conversations to identify what had changed. The agent proposed more than 200 documentation updates per week and included context for each one.</p>
-              <p>I also built a review platform with a Go gRPC backend and TiDB. Engineers could edit, approve, and apply proposals, and the platform kept a version history. A scheduled pipeline matched each proposal to the team that owned the documentation and sent engineers personalized recommendations in Slack.</p>
+              <p>I built an AI agent to catch engineering documentation that was missing or had fallen out of date. It looked at merged pull requests, Linear tickets, meeting notes, and Slack conversations to figure out what had changed and which docs needed attention. It generated more than 200 proposals a week, each with context about the change.</p>
+              <p>I built the review platform that turned those proposals into updates engineers could use. A backend written in Go exposed a gRPC API, and TiDB stored the proposals and their version history. Engineers could edit, approve, and apply the proposed changes in the same platform. A scheduled job used documentation ownership metadata to identify the responsible teams and send personalized Slack recommendations across Plaid’s engineering organization.</p>
             </div>
           </div>
         </article>
@@ -122,8 +122,8 @@
             </div>
             <div>
               <h3>What I built</h3>
-              <p>I built a chat interface that let users run tools on MIND 3.0 with plain-language requests. The interface connected to authenticated tool execution and showed users feedback as each request ran. The FastAPI backend searched ChromaDB to find the tools most relevant to the request.</p>
-              <p>Before calling the SDK, the backend validated the model’s proposed tool call. I evaluated and deployed at least seven open-source models. Refining the prompts and tool definitions cut invalid tool calls by 60%.</p>
+              <p>I built a chat interface that turned plain-language requests into tool calls on MIND 3.0, Multiscale’s internal data and modeling platform. Users could describe what they wanted to do and see live feedback while the system ran the tool with their authenticated access.</p>
+              <p>On the backend, I used FastAPI to assemble prompts with the conversation history and retrieve relevant tool descriptions from ChromaDB. The backend checked the model’s proposed tool call before passing it to the MIND SDK. I evaluated and deployed at least seven open-source language models, looking at how reliably each produced the structured output the tools expected. Refining the prompts and tool definitions cut invalid calls by 60%.</p>
             </div>
           </div>
         </article>
@@ -145,7 +145,7 @@
             </div>
             <div>
               <h3>What I built</h3>
-              <p>I built an acquisition-screening pipeline using Python, R, and Excel. It automated the collection of company data from the web and used machine learning to evaluate potential acquisition targets. The pipeline evaluated more than 300 companies. It cut data aggregation time by 80%, making it easier to put together a list of companies for review.</p>
+              <p>I built an acquisition-screening pipeline in Python, R, and Excel to help the team evaluate potential acquisitions. It collected company data from the web automatically and brought it together for analysis. Machine learning models used that data to evaluate companies for review. The pipeline screened more than 300 potential acquisition targets and cut the time spent gathering and combining company data by 80%.</p>
             </div>
           </div>
         </article>

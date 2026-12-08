@@ -150,28 +150,19 @@
 .work-story .quiet-link { font-size: .875rem; }
 
 .school-mast {
-  position: relative;
   display: grid;
   grid-template-columns: 1.38fr 1fr;
   align-items: start;
   column-gap: 6%;
-  padding-top: clamp(3rem, 6vw, 6rem);
+  padding-block: clamp(3rem, 6vw, 6rem) clamp(1.5rem, 3vw, 3rem);
 }
-.school-opening { padding-block: clamp(1rem, 3vw, 3rem) 2rem; z-index: 1; }
-.education-interior { --rise: clamp(2.5rem, 5vw, 5rem); }
-.school-opening .page-summary { margin-top: 1.5rem; }
+.school-opening { padding-top: clamp(1rem, 3vw, 3rem); }
+.education-interior { --rise: 0rem; }
+.school-opening .page-summary { max-width: 46ch; margin-top: 1.5rem; }
 .school-opening .index-links { margin-top: 1rem; }
 .school-photo { align-self: start; }
 .school-photo img { aspect-ratio: .98; object-fit: cover; object-position: center 48%; }
-.school-photo figcaption { color: var(--dark-muted); }
-.chalk-photo {
-  position: absolute;
-  width: min(32%, 24rem);
-  left: 25%;
-  bottom: -.65rem;
-  border: clamp(.3rem, .9vw, .7rem) solid var(--paper);
-}
-.chalk-photo img { aspect-ratio: 2; object-fit: cover; object-position: center 38%; }
+.school-photo figcaption { color: var(--muted); }
 .schools > h2 { margin-bottom: 2rem; }
 .school-entry {
   display: grid;
@@ -311,7 +302,6 @@
   .school-mast { gap: 1.25rem; }
   .school-opening { padding-top: 1rem; }
   .school-opening h1 { font-size: clamp(3.8rem, 10.5vw, 6rem); }
-  .chalk-photo { display: none; }
   .career-interior .work-entry {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas: "brand" "heading" "story";
