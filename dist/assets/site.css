@@ -241,6 +241,18 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
   box-shadow: 0 .55rem 2rem #0003;
 }
 .bio-work .bio-photo { grid-column: 2; }
+.plaid-photos {
+  display: grid;
+  gap: .5rem;
+}
+.plaid-name-tag {
+  justify-self: end;
+  width: 84%;
+  aspect-ratio: 1.9;
+  height: auto;
+  object-fit: cover;
+  object-position: center 61%;
+}
 .bio-work .bio-copy { grid-column: 1; margin-inline: 0 -.75rem; }
 .bio-copy h2 { font-size: clamp(2.15rem, 4vw, 3.9rem); }
 .bio-copy p {
