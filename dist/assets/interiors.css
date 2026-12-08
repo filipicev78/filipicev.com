@@ -98,7 +98,7 @@
 .work-entry {
   display: grid;
   grid-template-columns: minmax(0, 1.24fr) minmax(0, 1fr);
-  grid-template-areas: "photo heading" "photo story";
+  grid-template-areas: "brand heading" "brand story";
   grid-template-rows: auto 1fr;
   column-gap: var(--work-gap);
   row-gap: clamp(1.25rem, 2.6vw, 2.4rem);
@@ -110,7 +110,7 @@
 }
 .work-entry:nth-of-type(3) {
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.24fr);
-  grid-template-areas: "heading photo" "story photo";
+  grid-template-areas: "heading brand" "story brand";
 }
 .work-hero { margin-bottom: clamp(2rem, 5vw, 4.5rem); }
 .work-hero img {
@@ -119,32 +119,17 @@
   object-position: 50% 61%;
   background: var(--mid);
 }
-.work-photo,
-.work-brand { grid-area: photo; align-self: center; min-width: 0; }
-.work-photo > img {
-  aspect-ratio: 1.65;
-  object-fit: cover;
-  object-position: 67% center;
-  background: var(--mid);
-}
-.work-photo-brand {
-  padding: clamp(.8rem, 2vw, 1.3rem) clamp(1rem, 2.7vw, 2rem);
-  background: #223b71;
-}
-.work-photo-brand img { width: min(100%, 15rem); }
 .work-brand {
-  display: grid;
-  place-items: center;
-  min-height: clamp(10rem, 18vw, 17rem);
-  padding: clamp(1.5rem, 5vw, 4.5rem);
-  border: 1px solid var(--rule);
-  background: #f4f4f2;
+  grid-area: brand;
+  align-self: center;
+  min-width: 0;
 }
-.work-brand img { width: min(100%, 25rem); }
-#plaid .work-brand img { width: min(100%, 15rem); }
-.work-photo figcaption,
+.work-brand img {
+  width: min(94%, 34rem);
+  margin-inline: auto;
+}
+#plaid .work-brand img { width: min(76%, 23rem); }
 .work-hero figcaption { color: var(--muted); line-height: 1.45; }
-.work-photo figcaption a,
 .work-hero figcaption a { text-underline-offset: .17em; }
 
 .work-heading { grid-area: heading; }
@@ -329,7 +314,7 @@
   .chalk-photo { display: none; }
   .career-interior .work-entry {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "photo" "heading" "story";
+    grid-template-areas: "brand" "heading" "story";
   }
   .reading-mast { gap: 5%; }
 }
@@ -348,7 +333,6 @@
   .work-hero { margin-inline: calc(-1 * var(--edge)); }
   .work-hero img { aspect-ratio: 1.72; }
   .work-hero figcaption { margin-inline: var(--edge); }
-  .work-photo > img { aspect-ratio: 1.5; }
   .school-opening { padding-block: 0; }
   .school-opening .index-links { row-gap: 0; }
   .school-photo img { aspect-ratio: 1.32; object-position: center 38%; }
