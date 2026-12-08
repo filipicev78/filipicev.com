@@ -9,18 +9,19 @@
   <meta property="og:description" content="Filip Icev’s education at the University of Michigan and Eastside Preparatory School.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://filipicev.com/education/">
-  <meta property="og:image" content="https://filipicev.com/assets/portrait.webp">
+  <meta property="og:image" content="https://filipicev.com/assets/stadium-entrance.webp">
   <link rel="canonical" href="https://filipicev.com/education/">
   <link rel="icon" href="/assets/fi.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/interiors.css">
   <title>Education · Filip Icev</title>
 </head>
-<body>
+<body class="interior education-interior">
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="wordmark" href="/">Filip Icev</a>
+      <a class="interior-signature" href="/">Filip Icev</a>
       <nav aria-label="Main navigation">
         <a href="/">Home</a>
         <a href="/career/">Career</a>
@@ -31,54 +32,63 @@
       </nav>
     </div>
   </header>
-  <main id="main">
-    <div class="wrap inner-page">
-      <section class="page-intro">
+  <main id="main" tabindex="-1">
+    <div class="frame school-mast">
+      <div class="school-opening">
         <h1>Education</h1>
-        <p>I went to Eastside Prep in Kirkland. I’m now at Michigan, studying computer science with a math minor.</p>
-      </section>
-
-      <section class="career-section" aria-labelledby="schools">
+        <p class="page-summary">I study computer science with a math minor at the University of Michigan. Before Ann Arbor, I spent eight years at Eastside Prep in Kirkland, Washington.</p>
+        <nav class="index-links" aria-label="Jump to a school"><a href="#michigan">University of Michigan</a><a href="#eastside-prep">Eastside Prep</a></nav>
+      </div>
+      <figure class="school-photo monochrome">
+        <img src="/assets/stadium-entrance.webp" alt="Fans in front of the large Michigan M outside Michigan Stadium" width="773" height="1031" fetchpriority="high" decoding="async">
+        <figcaption>Outside Michigan Stadium · Ann Arbor</figcaption>
+      </figure>
+      <figure class="chalk-photo monochrome" aria-hidden="true">
+        <img src="/assets/home-math-board.webp" alt="" width="523" height="382" loading="lazy" decoding="async">
+      </figure>
+    </div>
+    <section class="charcoal dark-rise" aria-labelledby="schools">
+      <div class="frame schools">
         <h2 id="schools">Schools</h2>
-        <div>
-          <article class="career-entry" id="michigan">
-            <span class="org-mark org-michigan"><img src="/assets/organizations/michigan.png" alt="" width="40" height="40"></span>
-            <div class="career-story">
-              <h3>University of Michigan</h3>
-              <p class="detail-role">Computer Science & Mathematics</p>
-              <dl class="study-list">
+        <article class="school-entry" id="michigan">
+          <div class="school-copy">
+            <p class="entry-meta">Ann Arbor, MI · 2024–present</p>
+            <h3>University of Michigan</h3>
+            <p>Computer science major, mathematics minor</p>
+            <dl class="coursework">
                 <div><dt>Systems</dt><dd>Operating Systems, Computer Organization, Advanced Operating Systems Projects</dd></div>
                 <div><dt>Computer science</dt><dd>Machine Learning, Data Structures and Algorithms, Theoretical Computer Science</dd></div>
                 <div><dt>Mathematics</dt><dd>Applied Linear Algebra, Probability, Multivariable Calculus</dd></div>
               </dl>
-            </div>
-            <p class="career-place">Ann Arbor, MI · 2024–present</p>
-          </article>
-          <article class="career-entry" id="eastside-prep">
-            <span class="org-mark org-eps"><img src="/assets/organizations/eps.png" alt="" width="40" height="40"></span>
-            <div class="career-story">
-              <h3>Eastside Preparatory School</h3>
-              <p class="detail-role">Class of 2024</p>
-              <p>I spent eight years at Eastside Prep in Kirkland. I played ultimate and soccer for the Eagles before graduating in 2024.</p>
-              <p><a class="text-link" href="/hobbies/#ultimate">See photos from ultimate and soccer</a></p>
-            </div>
-            <p class="career-place">Kirkland, WA · 2016–2024</p>
-          </article>
+          </div>
+          <figure>
+            <img src="/assets/ann-arbor.webp" alt="Filip and friends in Michigan colors at a football game" width="1100" height="729" loading="lazy" decoding="async">
+            <figcaption>Game day in Ann Arbor</figcaption>
+          </figure>
+        </article>
+        <article class="school-entry" id="eastside-prep">
+          <div class="school-copy">
+            <p class="entry-meta">Kirkland, WA · 2016–2024</p>
+            <h3>Eastside Preparatory School</h3>
+            <p>I played ultimate and soccer for the Eagles and graduated in 2024.</p>
+            <p><a class="quiet-link" href="/hobbies/#ultimate">See photos from ultimate and soccer</a></p>
+          </div>
+          <figure>
+            <img src="/assets/graduation.webp" alt="Filip and family posing together at graduation" width="860" height="648" loading="lazy" decoding="async">
+            <figcaption>Eastside Prep graduation, 2024</figcaption>
+          </figure>
+        </article>
+        <div class="campus-strip">
+          <figure><img src="/assets/ann-arbor-friends.webp" alt="Filip and friends posing together indoors in Ann Arbor" width="773" height="1031" loading="lazy" decoding="async"></figure>
+          <figure><img src="/assets/ann-arbor-night.webp" alt="A snowy street in Ann Arbor at night" width="773" height="1031" loading="lazy" decoding="async"></figure>
+          <figure><img src="/assets/museum.webp" alt="Filip looking up at an exhibit in a museum gallery" width="773" height="1031" loading="lazy" decoding="async"></figure>
         </div>
-      </section>
-
-      <div class="photo-grid education-photos">
-        <figure><img src="/assets/graduation.webp" alt="Filip and family posing together at graduation" width="860" height="648" loading="lazy" decoding="async"></figure>
-        <figure><img src="/assets/ann-arbor.webp" alt="Filip and friends in Michigan colors at a football game" width="1100" height="729" loading="lazy" decoding="async"></figure>
-        <figure><img src="/assets/ann-arbor-friends.webp" alt="Filip and friends posing together indoors in Ann Arbor" width="773" height="1031" loading="lazy" decoding="async"></figure>
-        <figure><img src="/assets/stadium-entrance.webp" alt="Fans in front of a large maize Michigan M at the stadium" width="773" height="1031" loading="lazy" decoding="async"></figure>
-        <figure><img src="/assets/museum.webp" alt="Filip looking up at an exhibit in a museum gallery" width="773" height="1031" loading="lazy" decoding="async"></figure>
       </div>
-    </div>
+    </section>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <a class="wordmark" href="/">Filip Icev</a>
+      <a class="interior-signature" href="/">Filip Icev</a>
       <div class="footer-links">
         <a href="https://www.linkedin.com/in/filipicev">LinkedIn</a>
         <a href="https://github.com/filipicev78">GitHub</a>
