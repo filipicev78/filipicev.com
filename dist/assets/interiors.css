@@ -34,13 +34,8 @@
   margin: 0;
 }
 .interior .footer-inner { min-height: 5.75rem; }
-.interior .footer-links a:hover { color: var(--dark-ink); }
+.interior .footer-inner figcaption { margin: 0; }
 .interior .skip { color: var(--ink); }
-.interior-signature {
-  font: italic 1.95rem / 1 var(--display);
-  white-space: nowrap;
-  text-decoration: none;
-}
 
 .interior h1,
 .interior h2,
@@ -69,8 +64,7 @@
   color-scheme: dark;
 }
 .charcoal a:hover { color: var(--dark-ink); text-decoration-thickness: 2px; }
-.charcoal :focus-visible,
-.interior .site-footer :focus-visible { outline-color: var(--dark-ink); }
+.charcoal :focus-visible { outline-color: var(--dark-ink); }
 .dark-rise { margin-top: calc(-1 * var(--rise)); padding-block: calc(var(--rise) + 4.5rem) clamp(4rem, 9vw, 8rem); }
 .entry-meta,
 .charcoal figcaption { color: var(--dark-muted); font-variant-numeric: tabular-nums; }
@@ -90,7 +84,6 @@
 }
 .career-interior h1 { font-size: clamp(4.25rem, 9vw, 8.75rem); }
 .work-intro p { max-width: 41ch; font-size: clamp(1rem, 1.5vw, 1.18rem); }
-.work-intro .quiet-link { font-size: .9rem; }
 .work-index { grid-column: 1 / -1; margin-top: clamp(.8rem, 1.6vw, 1.45rem); }
 .work-index a { font-weight: 600; }
 .work-section { padding-bottom: var(--work-section-space); }
@@ -168,8 +161,10 @@
   grid-template-columns: minmax(0, 1.23fr) minmax(0, 1fr);
   gap: clamp(1.5rem, 3vw, 3rem) clamp(2rem, 8vw, 7.5rem);
   padding-block: 2.5rem;
-  border-top: 1px solid var(--dark-rule);
 }
+.charcoal .school-entry { border-top: 1px solid var(--dark-rule); }
+.school-band { background: var(--silver); }
+.school-band .entry-meta, .school-band figcaption { color: var(--muted); }
 .school-copy h3 { margin-block: .65rem .8rem; }
 .school-copy p + p { margin-top: .8rem; }
 .school-entry figure { align-self: start; }
@@ -295,9 +290,6 @@
 
 @media (max-width: 620px) {
   .interior .header-inner { min-height: 3.4rem; padding-block: .35rem; }
-  .interior .header-inner nav { margin: 0; column-gap: .4rem; }
-  .interior .header-inner nav a { min-height: 2.75rem; font-size: .875rem; }
-  .interior .footer-inner { flex-wrap: wrap; padding-block: 1rem; }
   .dark-rise { padding-top: calc(var(--rise) + 2.25rem); }
   .work-mast, .school-mast, .school-entry, .reading-mast, .hobby-chapter { grid-template-columns: 1fr; }
   .work-mast { gap: .75rem; }
@@ -319,6 +311,5 @@
 }
 
 @media (max-width: 375px) {
-  .interior .header-inner nav { display: grid; grid-template-columns: repeat(3, 1fr); }
   .interior h1 { font-size: 3.65rem; }
 }

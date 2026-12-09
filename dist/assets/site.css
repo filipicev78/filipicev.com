@@ -57,14 +57,13 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
 .skip { position: absolute; z-index: 10; left: 1rem; top: .75rem; background: var(--paper); padding: .65rem .9rem; transform: translateY(-200%); }
 .skip:focus { transform: none; }
 
-.header-inner, .footer-inner {
-  display: flex;
+.header-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
   align-items: center;
-  justify-content: space-between;
-  gap: .25rem 1.5rem;
+  column-gap: clamp(.75rem, 4vw, 3rem);
+  min-height: 4.65rem;
 }
-.header-inner { min-height: 4.65rem; }
-.header-inner nav { margin-left: auto; }
 .site-header-over-photo {
   position: absolute;
   inset: 0 0 auto;
@@ -75,18 +74,14 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
   --hero-title-size: clamp(7.2rem, 14.4vw, 14.4rem);
   --hero-top: clamp(5.5rem, 8vw, 8rem);
 }
-.wordmark {
-  text-decoration: none;
-  white-space: nowrap;
-  font-weight: 600;
-  font-size: 2.76rem;
-  line-height: 1;
-  letter-spacing: .12em;
-  text-transform: uppercase;
+.header-inner nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 clamp(.75rem, 2.4vw, 2.7rem);
 }
-.header-inner nav, .footer-links { display: flex; flex-wrap: wrap; gap: 0 clamp(.75rem, 2.8vw, 2.7rem); }
-.header-inner nav { align-items: center; }
-.header-inner nav a, .footer-links a {
+.header-inner .profile-nav { flex-wrap: nowrap; }
+.header-inner nav a {
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
@@ -96,9 +91,22 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
   text-decoration-thickness: 1px;
 }
 .header-inner nav a { color: var(--muted); }
-.header-inner nav a:hover, .header-inner nav [aria-current="page"], .footer-links a:hover { color: var(--ink); text-decoration-line: underline; }
+.header-inner nav a:hover, .header-inner nav [aria-current="page"] { color: var(--ink); text-decoration-line: underline; }
 .site-footer { margin-top: var(--section-gap); background: var(--silver); }
-.footer-inner { min-height: 7rem; }
+.footer-inner {
+  display: grid;
+  align-content: center;
+  gap: .4rem;
+  min-height: 7rem;
+  padding-block: 1.25rem;
+  text-align: center;
+}
+.footer-inner blockquote { margin: 0; }
+.footer-inner blockquote p {
+  font: italic clamp(1.2rem, 2.3vw, 1.65rem) / 1.25 "Nimbus Roman", Georgia, serif;
+  text-wrap: balance;
+}
+.footer-inner figcaption { font-size: .875rem; }
 
 .home-page {
   --home-paper: #141414;
@@ -106,14 +114,11 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
   background: var(--home-paper);
   color: var(--home-ink);
 }
-.home-page .bio-copy a:hover,
-.home-page .footer-links a:hover { color: #fff; }
-.home-page .bio-copy :focus-visible,
-.home-page .site-footer :focus-visible { outline-color: #fff; }
+.home-page .bio-copy a:hover { color: #fff; }
+.home-page .bio-copy :focus-visible { outline-color: #fff; }
 .home-page .skip { color: var(--ink); }
 .home-page .site-footer { margin-top: 0; background: var(--home-paper); }
 .home-page .footer-inner { min-height: 5rem; }
-.home-page .wordmark { font-size: .95rem; }
 .home-page main { position: relative; isolation: isolate; overflow: clip; }
 
 .home-hero {
@@ -449,13 +454,12 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
   .career-intro, .experience-entry { grid-template-columns: 1fr; }
   .experience-logo { width: min(100%, 22rem); aspect-ratio: 2.6; padding: .85rem 1.25rem; }
   .experience-logo img { max-height: 5.5rem; }
-  .header-inner { flex-direction: column; align-items: stretch; padding-top: .95rem; }
-  .header-inner .wordmark { font-size: clamp(2.15rem, 9vw, 2.76rem); align-self: flex-start; }
-  .header-inner nav { width: 100%; margin-left: 0; justify-content: space-between; gap: 0 .55rem; }
-  .site-header-over-photo nav { flex-wrap: nowrap; gap: 0 clamp(.25rem, 1.4vw, .55rem); }
-  .site-header-over-photo .header-inner nav { margin-top: 2.75rem; }
-  .site-header-over-photo nav a { flex: 1 1 auto; justify-content: center; white-space: nowrap; font-size: clamp(.67rem, 2.15vw, .875rem); }
-  .footer-inner { min-height: 5rem; }
+  .header-inner { align-items: start; padding-block: .65rem; }
+  .header-inner .main-nav {
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    column-gap: clamp(.5rem, 2vw, 1.25rem);
+  }
   .home-hero {
     --hero-title-size: clamp(4.2rem, 16.8vw, 7.2rem);
     --hero-top: 7.5rem;
@@ -513,10 +517,6 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
 }
 
 @media (width < 390px) {
-  .site-header-over-photo nav { display: grid; grid-template-columns: repeat(3, 1fr); }
-  .home-hero { --hero-top: 9.5rem; }
-}
-
-@media (max-width: 375px) {
-  .header-inner nav { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .header-inner .main-nav { grid-template-columns: repeat(2, max-content); }
+  .home-hero { --hero-top: 10.25rem; }
 }
