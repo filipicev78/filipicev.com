@@ -6,7 +6,7 @@
   --dark: #171717;
   --dark-ink: #ededed;
   --dark-muted: #b9b9b9;
-  --rule: #b5b5b5;
+  --strong-rule: 2px solid #000;
   --dark-rule: #515151;
   --display: "Nimbus Roman", Georgia, serif;
   --edge: clamp(1.125rem, 6vw, 6rem);
@@ -23,7 +23,7 @@
   margin-inline: auto;
 }
 
-.interior .site-header { border-bottom: 2px solid #000; }
+.interior .site-header { border-bottom: var(--strong-rule); }
 .interior .header-inner { min-height: 4.6rem; padding-block: 0; }
 .interior .header-inner nav { gap: 0 clamp(.8rem, 2.3vw, 2.2rem); }
 .interior .header-inner nav a { color: var(--ink); }
@@ -99,7 +99,7 @@
 .work-entry + .work-entry {
   margin-top: var(--work-section-space);
   padding-top: var(--work-section-space);
-  border-top: 1px solid var(--rule);
+  border-top: var(--strong-rule);
 }
 .work-entry:nth-of-type(even) {
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.24fr);
