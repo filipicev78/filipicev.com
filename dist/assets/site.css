@@ -92,7 +92,8 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
   text-decoration-thickness: 1px;
 }
 .header-inner nav a { color: var(--muted); }
-.header-inner nav a:hover, .header-inner nav [aria-current="page"] { color: var(--ink); text-decoration-line: underline; }
+.header-inner nav a:hover, .header-inner nav [aria-current="page"] { color: var(--ink); }
+.header-inner nav a:hover:not([aria-current="page"]) { text-decoration-line: underline; }
 .site-footer { margin-top: var(--section-gap); background: var(--silver); }
 .footer-inner {
   display: grid;
