@@ -158,6 +158,7 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 2rem); }
     animation: home-intro 1s cubic-bezier(.16, 1, .3, 1) 1s backwards;
   }
   .play-home-intro .site-header-over-photo nav { animation-delay: 2.15s; }
+  .play-home-intro .site-header-over-photo .profile-nav { animation-delay: 2.6s; }
   .play-home-intro .site-header-over-photo nav:focus-within { animation: none; }
   @keyframes settle-in {
     from { opacity: .9; transform: scale(1.018); }
