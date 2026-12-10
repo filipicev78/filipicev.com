@@ -219,33 +219,60 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
   .project-site-photo { width: min(100%, 40rem); }
 }
 
+.reading-interior { --reading-photo-overlap: clamp(4rem, 7vw, 6.5rem); }
 .reading-mast {
   display: grid;
-  grid-template-columns: minmax(0, .88fr) minmax(0, 1fr);
-  gap: clamp(1.75rem, 7vw, 7rem);
-  align-items: center;
-  padding-block: clamp(2.25rem, 5vw, 4.5rem);
+  grid-template-columns: minmax(0, 1fr) minmax(0, .92fr);
+  grid-template-areas: "photo opening";
+  align-items: end;
+  gap: clamp(2rem, 7vw, 7rem);
+  padding-top: clamp(2rem, 4vw, 3rem);
 }
-.reading-opening .page-summary { max-width: 40ch; margin-top: clamp(1rem, 3vw, 2.5rem); }
-.reading-photo img { width: 100%; height: auto; }
-.shelf-section { padding-block: clamp(3rem, 6vw, 5rem) clamp(4rem, 8vw, 7rem); }
+.reading-opening {
+  grid-area: opening;
+  padding-bottom: clamp(1.5rem, 4vw, 3rem);
+}
+.reading-interior .reading-opening h1 { font-size: clamp(3.65rem, 8vw, 6rem); }
+.reading-opening .page-summary {
+  max-width: 44ch;
+  margin-top: 1rem;
+  font-size: clamp(1.04rem, 1.6vw, 1.18rem);
+  text-wrap: pretty;
+}
+.reading-photo {
+  position: relative;
+  grid-area: photo;
+  margin-bottom: calc(-1 * var(--reading-photo-overlap));
+}
+.shelf-section {
+  padding-block: calc(var(--reading-photo-overlap) + clamp(1.75rem, 3vw, 3rem)) clamp(4rem, 8vw, 7rem);
+}
+@media (max-width: 760px) {
+  .reading-interior { --reading-photo-overlap: 2.5rem; }
+  .reading-mast {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "opening" "photo";
+    gap: 1.5rem;
+  }
+  .reading-opening { padding-bottom: 0; }
+  .reading-photo { width: min(100%, 30rem); }
+}
 .shelf-list {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
-  column-gap: clamp(.85rem, 3vw, 3rem);
+  gap: clamp(2rem, 4vw, 3.5rem) clamp(.85rem, 3vw, 3rem);
   padding: 0;
-  margin: clamp(1.5rem, 4vw, 3rem) 0 0;
+  margin: 0;
   list-style: none;
 }
 .shelf {
   display: grid;
   align-content: start;
-  gap: .95rem;
-  padding-block: clamp(1.1rem, 3vw, 2rem);
+  gap: .85rem;
 }
 .shelf:target .shelf-title { text-decoration: underline; text-underline-offset: .2em; }
-.shelf-art { display: grid; width: min(100%, 7rem); aspect-ratio: 112 / 166; place-items: center; }
-.shelf-art img { width: 100%; height: 100%; object-fit: contain; }
+.shelf-art { display: block; width: min(100%, clamp(7rem, 9vw, 8rem)); aspect-ratio: 112 / 166; }
+.shelf-art img { width: 100%; height: 100%; object-fit: contain; object-position: left top; }
 .shelf-placeholder {
   display: grid;
   place-items: center;
@@ -299,7 +326,7 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
 @media (max-width: 620px) {
   .interior .header-inner { min-height: 3.4rem; padding-block: .35rem; }
   .dark-rise { padding-top: calc(var(--rise) + 2.25rem); }
-  .work-mast, .school-mast, .school-entry, .reading-mast, .hobby-chapter { grid-template-columns: 1fr; }
+  .work-mast, .school-mast, .school-entry, .hobby-chapter { grid-template-columns: 1fr; }
   .work-mast { gap: .75rem; }
   .work-mast { padding-top: 1.55rem; }
   .work-index { gap: 0 1rem; margin-top: .25rem; }
@@ -310,7 +337,6 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
   .school-photo img { aspect-ratio: 1.32; object-position: center 38%; }
   .school-entry { gap: 1.25rem; }
   .coursework { grid-template-columns: 1fr; }
-  .reading-mast { gap: 1.35rem; }
   .shelf-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hobby-landscape img { object-position: 53% 55%; }
   .hobby-opening { padding: 1.2rem; }
