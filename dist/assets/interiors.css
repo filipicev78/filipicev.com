@@ -219,13 +219,17 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
   .project-site-photo { width: min(100%, 40rem); }
 }
 
-.reading-interior { --reading-photo-overlap: clamp(4rem, 7vw, 6.5rem); }
+.reading-interior {
+  --reading-photo-overlap: clamp(4rem, 7vw, 6.5rem);
+  --reading-columns: minmax(0, 1fr) minmax(0, .92fr);
+  --reading-column-gap: clamp(2rem, 7vw, 7rem);
+}
 .reading-mast {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, .92fr);
+  grid-template-columns: var(--reading-columns);
   grid-template-areas: "photo opening";
   align-items: end;
-  gap: clamp(2rem, 7vw, 7rem);
+  gap: var(--reading-column-gap);
   padding-top: clamp(2rem, 4vw, 3rem);
 }
 .reading-opening {
@@ -245,8 +249,19 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
   margin-bottom: calc(-1 * var(--reading-photo-overlap));
 }
 .shelf-section {
-  padding-block: calc(var(--reading-photo-overlap) + clamp(1.75rem, 3vw, 3rem)) clamp(4rem, 8vw, 7rem);
+  padding-bottom: clamp(4rem, 8vw, 7rem);
 }
+.shelf-section .frame {
+  display: grid;
+  grid-template-columns: var(--reading-columns);
+  grid-template-rows: var(--reading-photo-overlap) auto;
+  gap: clamp(2.25rem, 4vw, 3.75rem) var(--reading-column-gap);
+}
+.shelf-heading {
+  grid-column: 2;
+  align-self: center;
+}
+.reading-interior .shelf-heading { font-size: clamp(2.45rem, 5vw, 4.5rem); }
 @media (max-width: 760px) {
   .reading-interior { --reading-photo-overlap: 2.5rem; }
   .reading-mast {
@@ -256,9 +271,17 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
   }
   .reading-opening { padding-bottom: 0; }
   .reading-photo { width: min(100%, 30rem); }
+  .shelf-section .frame {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    gap: 1.35rem;
+    padding-top: calc(var(--reading-photo-overlap) + 1.25rem);
+  }
+  .shelf-heading { grid-column: 1; text-align: right; }
 }
 .shelf-list {
   display: grid;
+  grid-column: 1 / -1;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
   gap: clamp(2rem, 4vw, 3.5rem) clamp(.85rem, 3vw, 3rem);
   padding: 0;
@@ -322,13 +345,15 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
 .hobby-lede {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, .8fr);
-  align-items: end;
+  align-items: start;
   gap: .75rem var(--hobby-gap);
 }
 .hobbies-interior .hobby-band h2 { font-size: clamp(3rem, 7vw, 6rem); }
 .hobby-lede p,
 .hobby-copy p { max-width: 52ch; font-size: clamp(1rem, 1.45vw, 1.15rem); }
 .hobby-copy p { margin-top: .9rem; color: inherit; }
+.hobby-lede .hobby-copy p:first-child { margin-top: 0; }
+.hobby-copy .quiet-link { margin-top: .65rem; }
 .hobby-places { display: grid; gap: var(--hobby-space); margin-top: var(--hobby-space); }
 
 .hobby-spread {
@@ -392,6 +417,13 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
   border-top: 1px solid var(--dark-rule);
 }
 .hobby-destinations span { color: var(--dark-muted); font-size: .9rem; }
+.hobby-destinations li p {
+  flex: 0 0 100%;
+  margin: 0;
+  color: var(--dark-muted);
+  font-size: .9rem;
+  line-height: 1.5;
+}
 .hobby-outdoors img { width: 100%; aspect-ratio: 1.42; object-fit: cover; }
 .hobby-outdoors #hiking img { object-position: center 67%; }
 .hobby-panorama { margin-top: var(--hobby-gap); }
