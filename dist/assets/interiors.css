@@ -170,6 +170,7 @@
 .school-copy p + p { margin-top: .8rem; }
 .school-entry figure { align-self: start; }
 .school-entry figure img { aspect-ratio: 1.5; object-fit: cover; }
+.school-photos { display: grid; align-self: start; gap: 1rem; }
 .school-coursework { grid-column: 1 / -1; }
 .interior .school-coursework h3 {
   margin-block: 1.33em .8rem;
