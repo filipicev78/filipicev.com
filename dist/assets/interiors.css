@@ -488,22 +488,32 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
 
 .hobby-cards { gap: 0; }
 .hobby-card {
-  display: flex;
-  flex-direction: column;
+  position: relative;
+  display: grid;
+  place-items: center;
   width: clamp(3.5rem, 7vw, 5.5rem);
   aspect-ratio: 2 / 3;
-  padding: .4em;
   border: 1px solid var(--ink);
   border-radius: .4rem;
   background: var(--paper);
-  font: clamp(1rem, 2.3vw, 1.75rem)/1 var(--display);
+  color: var(--ink);
+  font: clamp(1rem, 2vw, 1.4rem)/1 var(--display);
   transform: rotate(-12deg);
 }
 .hobby-card:last-child {
   margin-left: -.75rem;
+  background: var(--ink);
+  color: var(--paper);
   transform: translateY(5%) rotate(12deg);
 }
-.hobby-card span { align-self: center; margin-top: auto; margin-bottom: auto; font-size: 1.4em; }
+.hobby-card::before,
+.hobby-card::after {
+  position: absolute;
+  content: attr(data-rank);
+}
+.hobby-card::before { top: .4em; left: .4em; }
+.hobby-card::after { right: .4em; bottom: .4em; transform: rotate(180deg); }
+.hobby-card span { font-size: 2em; }
 
 @media (max-width: 760px) {
   .hobby-lede, .hobby-spread, .hobby-table { grid-template-columns: minmax(0, 1fr); }
