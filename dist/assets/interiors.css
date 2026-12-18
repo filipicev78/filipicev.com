@@ -323,8 +323,7 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
   gap: clamp(.35rem, .8vw, .8rem);
 }
 .hobby-cover img,
-.hobby-magnum-photos img,
-.hobby-soccer-photos img { height: 100%; object-fit: cover; }
+.hobby-magnum-photos img { height: 100%; object-fit: cover; }
 .hobby-cover img:nth-child(2) { object-position: center 60%; }
 .hobby-cover img:last-child { object-position: center 57%; }
 
@@ -393,15 +392,10 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
 .hobby-magnum-photos img:last-child { align-self: center; height: auto; }
 .hobby-soccer-photos {
   display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
-  grid-template-rows: clamp(15rem, 29vw, 26rem);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: .7rem;
 }
-.hobby-soccer-photos img:last-child {
-  align-self: end;
-  height: 74%;
-  object-position: 27% center;
-}
+.hobby-soccer-photos img { aspect-ratio: 1.5; object-fit: cover; }
 
 .hobby-outdoors {
   display: grid;
@@ -477,7 +471,7 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
 @media (max-width: 760px) {
   .hobby-lede, .hobby-spread, .hobby-outdoors, .hobby-table { grid-template-columns: minmax(0, 1fr); }
   .hobby-magnum .hobby-copy, .hobby-magnum-photos { grid-column: auto; grid-row: auto; }
-  .hobby-magnum-photos, .hobby-soccer-photos { grid-template-rows: clamp(13rem, 54vw, 23rem); }
+  .hobby-magnum-photos { grid-template-rows: clamp(13rem, 54vw, 23rem); }
 }
 
 @media (max-width: 520px) {
