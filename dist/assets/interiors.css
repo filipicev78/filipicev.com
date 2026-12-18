@@ -328,19 +328,19 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
 .hobby-title nav a { font-weight: 600; }
 .hobby-cover {
   display: grid;
-  grid-template-columns: minmax(0, 2.5fr) minmax(0, 1fr) minmax(0, .8fr);
+  grid-template-columns: minmax(0, 2.5fr) minmax(0, .8fr) minmax(0, 1fr);
   grid-template-rows: clamp(17rem, 32vw, 27rem);
   gap: var(--photo-gap);
 }
 .hobby-cover img,
 .hobby-gallery img { height: 100%; min-height: 0; object-fit: cover; }
-.hobby-cover img:nth-child(2) { object-position: center 60%; }
-.hobby-cover img:last-child { object-position: center 57%; }
+.hobby-cover img:nth-child(2) { object-position: center 57%; }
+.hobby-cover img:last-child { object-position: center 60%; }
 
 .hobby-band { padding-block: var(--hobby-space); }
 .hobby-lede {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, .8fr);
+  grid-template-columns: minmax(0, .78fr) minmax(0, 1.25fr);
   align-items: start;
   gap: .75rem var(--hobby-gap);
 }
@@ -348,10 +348,10 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
 .hobby-copy p { max-width: 52ch; font-size: clamp(1rem, 1.45vw, 1.15rem); }
 .hobby-copy p { margin-top: .9rem; color: inherit; }
 .hobby-lede .hobby-copy p:first-child { margin-top: 0; }
-.hobby-places { display: grid; gap: var(--hobby-gap); margin-top: var(--hobby-gap); }
-.hobby-places .hobby-spread {
-  padding-top: var(--hobby-gap);
-  border-top: 1px solid var(--hobby-rule);
+.hobby-places {
+  display: grid;
+  gap: var(--hobby-space);
+  margin-top: var(--hobby-space);
 }
 
 .hobby-spread {
@@ -367,11 +367,10 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
   border-collapse: collapse;
   text-align: left;
 }
-.hobby-record caption { padding-bottom: .5rem; font-weight: 700; text-align: left; }
+.hobby-record caption { padding-bottom: .35rem; font-weight: 700; text-align: left; }
 .hobby-record th,
 .hobby-record td {
-  padding-block: .5rem;
-  border-top: 1px solid var(--hobby-rule);
+  padding-block: .2rem;
   vertical-align: top;
 }
 .hobby-record th { width: 45%; padding-right: .75rem; font-weight: 600; }
@@ -379,21 +378,12 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
 
 .hobby-gallery { display: grid; gap: var(--photo-gap); }
 .hobby-eastside-photos {
-  grid-template-columns: repeat(7, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   grid-template-rows: repeat(2, minmax(0, 1fr));
-  gap: var(--photo-gap) 0;
-  aspect-ratio: 1.55;
+  aspect-ratio: 1.45;
 }
-.hobby-eastside-photos img { grid-column: span 2; }
-.hobby-eastside-photos img:nth-child(1) { grid-column: span 4; }
-.hobby-eastside-photos img:nth-child(2),
-.hobby-eastside-photos img:nth-child(3) { grid-column: span 3; }
-.hobby-eastside-photos img:nth-child(1),
-.hobby-eastside-photos img:nth-child(3),
-.hobby-eastside-photos img:nth-child(4) {
-  width: calc(100% - var(--photo-gap));
-}
-.hobby-eastside-photos img:nth-child(3) { object-position: center 32%; }
+.hobby-eastside-photos img:nth-child(-n + 3) { grid-column: span 2; }
+.hobby-eastside-photos img:nth-child(2) { object-position: center 27%; }
 
 .hobby-magnum { grid-template-columns: minmax(0, 1.25fr) minmax(0, .78fr); }
 .hobby-magnum .hobby-copy { grid-column: 2; grid-row: 1; }
@@ -407,9 +397,9 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
 .hobby-magnum-photos img:first-child { object-position: 57% center; }
 
 .hobby-club-photos {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  grid-template-columns: minmax(0, 3fr) minmax(0, 5fr);
   grid-template-rows: repeat(2, minmax(0, 1fr));
-  aspect-ratio: 1.5;
+  aspect-ratio: 1.45;
 }
 .hobby-club-photos img:first-child {
   grid-row: span 2;
@@ -516,7 +506,6 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
 @media (max-width: 760px) {
   .hobby-lede, .hobby-spread, .hobby-table { grid-template-columns: minmax(0, 1fr); }
   .hobby-magnum .hobby-copy, .hobby-magnum-photos { grid-column: auto; grid-row: auto; }
-  .hobby-places { gap: 2rem; margin-top: 2rem; }
 }
 
 @media (max-width: 520px) {
@@ -533,7 +522,7 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
     grid-template-rows: auto 8rem;
   }
   .hobby-cover img:first-child { grid-column: 1 / -1; aspect-ratio: 1.55; }
-  .hobby-cover img:last-child { object-position: center 65%; }
+  .hobby-cover img:nth-child(2) { object-position: center 65%; }
   .hobby-ski-photos img { aspect-ratio: 1.85; }
   .hobby-ski-photos img:last-child { aspect-ratio: 1.5; }
 }
