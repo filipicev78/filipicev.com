@@ -44,7 +44,7 @@
     <div class="frame work-mast">
       <h1>Career</h1>
       <div class="work-intro">
-        <p>I've been fortunate to turn my passion for computer science into the start of a career in software engineering. Here's a little about where I've worked and what I've worked on.</p>
+        <p>I’ve been fortunate to start a career in software engineering through my love of computer science. Here’s where I’ve worked and what I’ve built along the way.</p>
       </div>
       <nav class="index-links work-index" aria-label="Jump to a company">
         <a href="#sig">Susquehanna</a>
@@ -80,7 +80,8 @@
             </div>
             <div>
               <h3>What I’ll work on</h3>
-              <p>I’ll join the Trading Systems track in Bala Cynwyd in summer 2027. The role focuses on building low-latency trading software in C++. My previous internships centered on backend workflows and internal tools. I’m looking forward to bringing that experience to systems where performance is part of the problem from the start.</p>
+              <p>I’ll join the Trading Systems Engineering track in Bala Cynwyd in summer 2027, where I’ll work on low-latency trading software in C++. The team works with traders to build reliable systems that can run trading strategies and respond quickly as markets change.</p>
+              <a class="quiet-link" href="https://sig.com/careers/technology/">Technology at Susquehanna</a>
             </div>
           </div>
         </article>
@@ -97,13 +98,13 @@
           <div class="work-story">
             <div>
               <h3>About the company</h3>
-              <p>Plaid builds the infrastructure that lets people connect their financial accounts to apps. With the account holder’s permission, its APIs share financial data so developers can build services like budgeting tools and payment apps.</p>
+              <p>Plaid is a fintech company that builds the infrastructure that lets people connect their financial accounts to apps. With the account holder’s permission, its APIs share financial data so developers can build services like budgeting tools and payment apps.</p>
               <a class="quiet-link" href="https://plaid.com/how-it-works-for-consumers/">About Plaid</a>
             </div>
             <div>
               <h3>What I built</h3>
-              <p>I built an AI agent to catch engineering documentation that was missing or had fallen out of date. It looked at merged pull requests, Linear tickets, meeting notes, and Slack conversations to figure out what had changed and which docs needed attention. It generated more than 200 proposals a week, each with context about the change.</p>
-              <p>I built the review platform that turned those proposals into updates engineers could use. A backend written in Go exposed a gRPC API, and TiDB stored the proposals and their version history. Engineers could edit, approve, and apply the proposed changes in the same platform. A scheduled job used documentation ownership metadata to identify the responsible teams and send personalized Slack recommendations across Plaid’s engineering organization.</p>
+              <p>I built a service that used an AI agent to keep Plaid’s engineering docs up to date. The agent looked through merged pull requests, Linear tickets, meeting notes, and Slack conversations to figure out what had changed. It drafted updates, explained why each one was needed, and sent the proposals to the teams that owned the docs.</p>
+              <p>I also built the frontend and the backend that stored the proposals, so engineers could review and edit changes before merging them. The service updated more than 200 engineering documents a week, and 25% of Plaid’s engineers used it in the first week.</p>
             </div>
           </div>
         </article>
@@ -125,8 +126,8 @@
             </div>
             <div>
               <h3>What I built</h3>
-              <p>I built a chat interface that turned plain-language requests into tool calls on MIND 3.0, Multiscale’s internal data and modeling platform. Users could describe what they wanted to do and see live feedback while the system ran the tool with their authenticated access.</p>
-              <p>On the backend, I used FastAPI to assemble prompts with the conversation history and retrieve relevant tool descriptions from ChromaDB. The backend checked the model’s proposed tool call before passing it to the MIND SDK. I evaluated and deployed at least seven open-source language models, looking at how reliably each produced the structured output the tools expected. Refining the prompts and tool definitions cut invalid calls by 60%.</p>
+              <p>I built a chat interface for MIND 3.0, Multiscale’s internal data and modeling platform. Users could ask for what they needed in plain language and follow the tool’s progress as it ran with their existing permissions. That made it easier to get started without having to know which tool to use or how to run it.</p>
+              <p>I built the backend in FastAPI. It pulled in the chat history and looked up relevant tools in ChromaDB, then checked the model’s request before sending it to the MIND SDK. I tested and deployed at least seven open-source models to see how reliably they could call the tools. Reworking the prompts and tool definitions cut invalid calls by 60%.</p>
             </div>
           </div>
         </article>
@@ -148,7 +149,8 @@
             </div>
             <div>
               <h3>What I built</h3>
-              <p>I built an acquisition-screening pipeline in Python, R, and Excel to help the team evaluate potential acquisitions. It collected company data from the web automatically and brought it together for analysis. Machine learning models used that data to evaluate companies for review. The pipeline screened more than 300 potential acquisition targets and cut the time spent gathering and combining company data by 80%.</p>
+              <p>I built a pipeline in Python, R, and Excel to help the team decide which businesses to look at more closely. It gathered company data from the web, combined it for analysis, and used machine learning to screen potential acquisitions. For example, when reviewing a list of businesses in the same industry, the team could use the screening results to decide which companies to research first.</p>
+              <p>The pipeline screened more than 300 potential acquisitions and cut the time spent gathering and combining company data by 80%.</p>
             </div>
           </div>
         </article>
