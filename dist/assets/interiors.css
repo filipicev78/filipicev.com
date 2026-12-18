@@ -348,7 +348,6 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
 .hobby-copy p { max-width: 52ch; font-size: clamp(1rem, 1.45vw, 1.15rem); }
 .hobby-copy p { margin-top: .9rem; color: inherit; }
 .hobby-lede .hobby-copy p:first-child { margin-top: 0; }
-.hobby-copy .quiet-link { margin-top: .65rem; }
 .hobby-places { display: grid; gap: var(--hobby-gap); margin-top: var(--hobby-gap); }
 .hobby-places .hobby-spread {
   padding-top: var(--hobby-gap);
@@ -453,7 +452,6 @@ ul.coursework { padding: 0; list-style: none; color: #000; }
   gap: var(--hobby-gap);
   align-items: center;
 }
-.hobby-table .quiet-link { margin-top: .85rem; }
 .hobby-dice,
 .hobby-cards {
   display: flex;
